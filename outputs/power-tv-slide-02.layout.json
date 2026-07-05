@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/x0vn51",
-    "id": "x0vn51",
+    "aid": "sl/spw5us",
+    "id": "spw5us",
     "slide": 2,
-    "layoutId": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+    "layoutId": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+    "masterLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
     "masterLayoutName": "Master",
     "backgroundColor": "#F7F8F2",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+      "id": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "parentLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "id": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,20 +64,94 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sneloj2t",
+      "aid": "sh/fu18jqh0",
       "id": "1",
       "bbox": [
-        72,
-        64,
-        980,
-        74
+        0,
+        0,
+        1280,
+        720
       ],
       "geometry": "rect",
-      "text": "Why Power TV is needed",
-      "textPreview": "Why Power TV is needed",
-      "resolvedFontSize": 52,
+      "fillColor": "#F7F8F2",
+      "lineColor": "#F7F8F2",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/p8nqxs72",
+      "id": "2",
+      "bbox": [
+        705,
+        0,
+        575,
+        720
+      ],
+      "alt": "Power TV presentation visual",
+      "contentType": "image/png",
+      "imageFit": "cover",
+      "asset": {
+        "assetId": "2b10436d-ce69-4ac6-8cef-0b78be21cda8",
+        "contentType": "image/png",
+        "byteLength": 2264187
+      }
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x0nuxc3y",
+      "id": "3",
+      "bbox": [
+        640,
+        0,
+        180,
+        720
+      ],
+      "geometry": "rect",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/7ed8bat4",
+      "id": "4",
+      "bbox": [
+        72,
+        56,
+        90,
+        90
+      ],
+      "alt": "Power TV logo",
+      "contentType": "image/png",
+      "imageFit": "contain",
+      "asset": {
+        "assetId": "ad149766-04fb-431c-8a4f-83659fd9a796",
+        "contentType": "image/png",
+        "byteLength": 32933
+      }
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fil0rqd4",
+      "id": "5",
+      "bbox": [
+        72,
+        178,
+        600,
+        148
+      ],
+      "geometry": "rect",
+      "text": "Muslim communities need\na steady news voice",
+      "textPreview": "Muslim communities need | a steady news voice",
+      "resolvedFontSize": 54,
       "resolvedTextStyle": {
-        "fontSize": 52,
+        "fontSize": 54,
         "typeface": "+mn-lt",
         "color": "#061F1A",
         "bold": true,
@@ -90,20 +164,28 @@
         }
       },
       "textLayout": {
-        "lineCount": 1,
+        "lineCount": 3,
         "lines": [
           {
             "index": 1,
-            "text": "Why Power TV is needed"
+            "text": "Muslim communities"
+          },
+          {
+            "index": 2,
+            "text": "need"
+          },
+          {
+            "index": 3,
+            "text": "a steady news voice"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Why Power TV is needed",
+          "text": "Muslim communities need",
           "resolvedTextStyle": {
-            "fontSize": 52,
+            "fontSize": 54,
             "color": "#061F1A",
             "bold": true,
             "alignment": "left"
@@ -111,8 +193,29 @@
           "runs": [
             {
               "index": 1,
-              "text": "Why Power TV is needed",
-              "fontSize": 52,
+              "text": "Muslim communities need",
+              "fontSize": 54,
+              "color": "#061F1A",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "a steady news voice",
+          "resolvedTextStyle": {
+            "fontSize": 54,
+            "color": "#061F1A",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "a steady news voice",
+              "fontSize": 54,
               "color": "#061F1A",
               "bold": true,
               "alignment": "left"
@@ -124,23 +227,40 @@
       "lineWidth": 0
     },
     {
-      "order": 2,
+      "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/32lszqtc",
-      "id": "2",
+      "aid": "sh/83itgfml",
+      "id": "6",
       "bbox": [
         72,
-        170,
-        920,
-        92
+        350,
+        250,
+        7
       ],
       "geometry": "rect",
-      "text": "Muslim communities need fast, clear, verified updates\nthat speak with dignity and Islamic responsibility.",
-      "textPreview": "Muslim communities need fast, clear, verified updates | that speak with dignity and Islamic responsibility.",
-      "resolvedFontSize": 30,
+      "fillColor": "#D8A82F",
+      "lineColor": "#D8A82F",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xobm58z2",
+      "id": "7",
+      "bbox": [
+        72,
+        386,
+        575,
+        132
+      ],
+      "geometry": "rect",
+      "text": "Fast news travels every day.\nOur families need updates that are\nverified, useful, and spoken with dignity.",
+      "textPreview": "Fast news travels every day. | Our families need updates that are | verified, useful, and spoken with dignity.",
+      "resolvedFontSize": 28,
       "resolvedTextStyle": {
-        "fontSize": 30,
+        "fontSize": 28,
         "typeface": "+mn-lt",
         "color": "#0D6B4B",
         "bold": true,
@@ -153,24 +273,28 @@
         }
       },
       "textLayout": {
-        "lineCount": 2,
+        "lineCount": 3,
         "lines": [
           {
             "index": 1,
-            "text": "Muslim communities need fast, clear, verified updates"
+            "text": "Fast news travels every day."
           },
           {
             "index": 2,
-            "text": "that speak with dignity and Islamic responsibility."
+            "text": "Our families need updates that are"
+          },
+          {
+            "index": 3,
+            "text": "verified, useful, and spoken with dignity."
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Muslim communities need fast, clear, verified updates",
+          "text": "Fast news travels every day.",
           "resolvedTextStyle": {
-            "fontSize": 30,
+            "fontSize": 28,
             "color": "#0D6B4B",
             "bold": true,
             "alignment": "left"
@@ -178,8 +302,8 @@
           "runs": [
             {
               "index": 1,
-              "text": "Muslim communities need fast, clear, verified updates",
-              "fontSize": 30,
+              "text": "Fast news travels every day.",
+              "fontSize": 28,
               "color": "#0D6B4B",
               "bold": true,
               "alignment": "left"
@@ -189,9 +313,9 @@
         },
         {
           "index": 2,
-          "text": "that speak with dignity and Islamic responsibility.",
+          "text": "Our families need updates that are",
           "resolvedTextStyle": {
-            "fontSize": 30,
+            "fontSize": 28,
             "color": "#0D6B4B",
             "bold": true,
             "alignment": "left"
@@ -199,8 +323,29 @@
           "runs": [
             {
               "index": 1,
-              "text": "that speak with dignity and Islamic responsibility.",
-              "fontSize": 30,
+              "text": "Our families need updates that are",
+              "fontSize": 28,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "verified, useful, and spoken with dignity.",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "verified, useful, and spoken with dignity.",
+              "fontSize": 28,
               "color": "#0D6B4B",
               "bold": true,
               "alignment": "left"
@@ -212,23 +357,23 @@
       "lineWidth": 0
     },
     {
-      "order": 3,
+      "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ahoza1gv",
-      "id": "3",
+      "aid": "sh/mtwra5gb",
+      "id": "8",
       "bbox": [
         72,
-        304,
-        980,
-        150
+        528,
+        600,
+        94
       ],
       "geometry": "rect",
-      "text": "Power TV will focus on useful short news:\ncommunity safety, Palestine, Bangladesh, local events,\nmajor world stories, and reminders that turn news into service.",
-      "textPreview": "Power TV will focus on useful short news: | community safety, Palestine, Bangladesh, local events, | major world stories, and reminders t...",
-      "resolvedFontSize": 26,
+      "text": "Power TV brings local safety, Palestine,\nBangladesh, and Ummah stories into\none trusted short-form channel.",
+      "textPreview": "Power TV brings local safety, Palestine, | Bangladesh, and Ummah stories into | one trusted short-form channel.",
+      "resolvedFontSize": 22,
       "resolvedTextStyle": {
-        "fontSize": 26,
+        "fontSize": 22,
         "typeface": "+mn-lt",
         "color": "#101820",
         "alignment": "left",
@@ -244,32 +389,32 @@
         "lines": [
           {
             "index": 1,
-            "text": "Power TV will focus on useful short news:"
+            "text": "Power TV brings local safety, Palestine,"
           },
           {
             "index": 2,
-            "text": "community safety, Palestine, Bangladesh, local events,"
+            "text": "Bangladesh, and Ummah stories into"
           },
           {
             "index": 3,
-            "text": "major world stories, and reminders that turn news into service."
+            "text": "one trusted short-form channel."
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Power TV will focus on useful short news:",
+          "text": "Power TV brings local safety, Palestine,",
           "resolvedTextStyle": {
-            "fontSize": 26,
+            "fontSize": 22,
             "color": "#101820",
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "Power TV will focus on useful short news:",
-              "fontSize": 26,
+              "text": "Power TV brings local safety, Palestine,",
+              "fontSize": 22,
               "color": "#101820",
               "alignment": "left"
             }
@@ -278,17 +423,17 @@
         },
         {
           "index": 2,
-          "text": "community safety, Palestine, Bangladesh, local events,",
+          "text": "Bangladesh, and Ummah stories into",
           "resolvedTextStyle": {
-            "fontSize": 26,
+            "fontSize": 22,
             "color": "#101820",
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "community safety, Palestine, Bangladesh, local events,",
-              "fontSize": 26,
+              "text": "Bangladesh, and Ummah stories into",
+              "fontSize": 22,
               "color": "#101820",
               "alignment": "left"
             }
@@ -297,17 +442,17 @@
         },
         {
           "index": 3,
-          "text": "major world stories, and reminders that turn news into service.",
+          "text": "one trusted short-form channel.",
           "resolvedTextStyle": {
-            "fontSize": 26,
+            "fontSize": 22,
             "color": "#101820",
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "major world stories, and reminders that turn news into service.",
-              "fontSize": 26,
+              "text": "one trusted short-form channel.",
+              "fontSize": 22,
               "color": "#101820",
               "alignment": "left"
             }
@@ -318,42 +463,84 @@
       "lineWidth": 0
     },
     {
-      "order": 4,
+      "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lkjm1cfa",
-      "id": "4",
+      "aid": "sh/fepkzupw",
+      "id": "9",
       "bbox": [
-        72,
-        520,
-        760,
-        8
+        0,
+        664,
+        1280,
+        56
       ],
       "geometry": "rect",
-      "fillColor": "#E63946",
-      "lineColor": "#E63946",
+      "fillColor": "#061F1A",
+      "lineColor": "#061F1A",
       "lineWidth": 0
     },
     {
-      "order": 5,
-      "kind": "image",
+      "order": 10,
+      "kind": "shape",
       "scope": "slide",
-      "aid": "im/d4vmtwra",
-      "id": "5",
+      "aid": "sh/7adsji5s",
+      "id": "10",
       "bbox": [
-        1030,
-        64,
-        120,
-        120
+        72,
+        681,
+        760,
+        24
       ],
-      "alt": "Power TV logo",
-      "contentType": "image/png",
-      "imageFit": "contain",
-      "asset": {
-        "assetId": "e12d785c-a319-4eb8-bc01-c9f222de625f",
-        "contentType": "image/png",
-        "byteLength": 32933
-      }
+      "geometry": "rect",
+      "text": "POWER TV | News With Purpose",
+      "textPreview": "POWER TV | News With Purpose",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "POWER TV | News With Purpose"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "POWER TV | News With Purpose",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "POWER TV | News With Purpose",
+              "fontSize": 17,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
     }
   ],
   "composeRuns": []

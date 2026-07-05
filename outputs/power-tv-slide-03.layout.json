@@ -2,15 +2,15 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/9op25l",
-    "id": "9op25l",
+    "aid": "sl/omobsk",
+    "id": "omobsk",
     "slide": 3,
-    "layoutId": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+    "layoutId": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+    "masterLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
     "masterLayoutName": "Master",
-    "backgroundColor": "#061F1A",
+    "backgroundColor": "#F7F8F2",
     "frame": {
       "left": 0,
       "top": 0,
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+      "id": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "parentLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "id": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fa9w3m94",
+      "aid": "sh/b6xkf6dc",
       "id": "1",
       "bbox": [
         0,
@@ -73,68 +73,30 @@
         720
       ],
       "geometry": "rect",
-      "fillColor": "#061F1A",
-      "lineColor": "#061F1A",
+      "fillColor": "#F7F8F2",
+      "lineColor": "#F7F8F2",
       "lineWidth": 0
     },
     {
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8v6psfil",
+      "aid": "sh/0rqd4vmt",
       "id": "2",
       "bbox": [
-        0,
-        0,
-        520,
-        720
+        72,
+        58,
+        1060,
+        72
       ],
       "geometry": "rect",
-      "fillColor": "#0D6B4B",
-      "lineColor": "#0D6B4B",
-      "lineWidth": 0
-    },
-    {
-      "order": 3,
-      "kind": "image",
-      "scope": "slide",
-      "aid": "im/gfmlkjm1",
-      "id": "3",
-      "bbox": [
-        72,
-        54,
-        88,
-        88
-      ],
-      "alt": "Power TV logo",
-      "contentType": "image/png",
-      "imageFit": "contain",
-      "asset": {
-        "assetId": "60cbdcf8-efd8-4b66-a71e-0e12169dbf63",
-        "contentType": "image/png",
-        "byteLength": 32933
-      }
-    },
-    {
-      "order": 4,
-      "kind": "shape",
-      "scope": "slide",
-      "aid": "sh/qd4vmtwr",
-      "id": "4",
-      "bbox": [
-        72,
-        180,
-        950,
-        70
-      ],
-      "geometry": "rect",
-      "text": "What we will cover every day",
-      "textPreview": "What we will cover every day",
+      "text": "The need is real, and awareness matters",
+      "textPreview": "The need is real, and awareness matters",
       "resolvedFontSize": 52,
       "resolvedTextStyle": {
         "fontSize": 52,
         "typeface": "+mn-lt",
-        "color": "#FFFFFF",
+        "color": "#061F1A",
         "bold": true,
         "alignment": "left",
         "insets": {
@@ -149,26 +111,26 @@
         "lines": [
           {
             "index": 1,
-            "text": "What we will cover every day"
+            "text": "The need is real, and awareness matters"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "What we will cover every day",
+          "text": "The need is real, and awareness matters",
           "resolvedTextStyle": {
             "fontSize": 52,
-            "color": "#FFFFFF",
+            "color": "#061F1A",
             "bold": true,
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "What we will cover every day",
+              "text": "The need is real, and awareness matters",
               "fontSize": 52,
-              "color": "#FFFFFF",
+              "color": "#061F1A",
               "bold": true,
               "alignment": "left"
             }
@@ -179,25 +141,26 @@
       "lineWidth": 0
     },
     {
-      "order": 5,
+      "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fyxobm58",
-      "id": "5",
+      "aid": "sh/tcj6tova",
+      "id": "3",
       "bbox": [
-        96,
-        290,
-        970,
-        230
+        72,
+        142,
+        1020,
+        92
       ],
       "geometry": "rect",
-      "text": "- Canada Muslim community news\n- Bangladesh Desk\n- Palestine Watch\n- USA and UK Muslim updates\n- Accidents, safety alerts, and major world stories\n- Short dawah reflections tied to real life",
-      "textPreview": "- Canada Muslim community news | - Bangladesh Desk | - Palestine Watch | - USA and UK Muslim updates | - Accidents, safety alerts, and ma...",
-      "resolvedFontSize": 27,
+      "text": "Recent official and civil-rights reporting\nshows why Muslim communities need\ncareful, calm, source-based coverage.",
+      "textPreview": "Recent official and civil-rights reporting | shows why Muslim communities need | careful, calm, source-based coverage.",
+      "resolvedFontSize": 26,
       "resolvedTextStyle": {
-        "fontSize": 27,
+        "fontSize": 26,
         "typeface": "+mn-lt",
-        "color": "#F7F8F2",
+        "color": "#0D6B4B",
+        "bold": true,
         "alignment": "left",
         "insets": {
           "top": 4.8,
@@ -207,49 +170,39 @@
         }
       },
       "textLayout": {
-        "lineCount": 6,
+        "lineCount": 3,
         "lines": [
           {
             "index": 1,
-            "text": "- Canada Muslim community news"
+            "text": "Recent official and civil-rights reporting"
           },
           {
             "index": 2,
-            "text": "- Bangladesh Desk"
+            "text": "shows why Muslim communities need"
           },
           {
             "index": 3,
-            "text": "- Palestine Watch"
-          },
-          {
-            "index": 4,
-            "text": "- USA and UK Muslim updates"
-          },
-          {
-            "index": 5,
-            "text": "- Accidents, safety alerts, and major world stories"
-          },
-          {
-            "index": 6,
-            "text": "- Short dawah reflections tied to real life"
+            "text": "careful, calm, source-based coverage."
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "- Canada Muslim community news",
+          "text": "Recent official and civil-rights reporting",
           "resolvedTextStyle": {
-            "fontSize": 27,
-            "color": "#F7F8F2",
+            "fontSize": 26,
+            "color": "#0D6B4B",
+            "bold": true,
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "- Canada Muslim community news",
-              "fontSize": 27,
-              "color": "#F7F8F2",
+              "text": "Recent official and civil-rights reporting",
+              "fontSize": 26,
+              "color": "#0D6B4B",
+              "bold": true,
               "alignment": "left"
             }
           ],
@@ -257,18 +210,20 @@
         },
         {
           "index": 2,
-          "text": "- Bangladesh Desk",
+          "text": "shows why Muslim communities need",
           "resolvedTextStyle": {
-            "fontSize": 27,
-            "color": "#F7F8F2",
+            "fontSize": 26,
+            "color": "#0D6B4B",
+            "bold": true,
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "- Bangladesh Desk",
-              "fontSize": 27,
-              "color": "#F7F8F2",
+              "text": "shows why Muslim communities need",
+              "fontSize": 26,
+              "color": "#0D6B4B",
+              "bold": true,
               "alignment": "left"
             }
           ],
@@ -276,75 +231,100 @@
         },
         {
           "index": 3,
-          "text": "- Palestine Watch",
+          "text": "careful, calm, source-based coverage.",
           "resolvedTextStyle": {
-            "fontSize": 27,
-            "color": "#F7F8F2",
+            "fontSize": 26,
+            "color": "#0D6B4B",
+            "bold": true,
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "- Palestine Watch",
-              "fontSize": 27,
-              "color": "#F7F8F2",
+              "text": "careful, calm, source-based coverage.",
+              "fontSize": 26,
+              "color": "#0D6B4B",
+              "bold": true,
               "alignment": "left"
             }
           ],
           "marginLeft": 0
-        },
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/idonyd0z",
+      "id": "4",
+      "bbox": [
+        72,
+        235,
+        340,
+        220
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#DDE7E1",
+      "lineWidth": 1
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/byhgn29g",
+      "id": "5",
+      "bbox": [
+        98,
+        259,
+        288,
+        62
+      ],
+      "geometry": "rect",
+      "text": "+94%",
+      "textPreview": "+94%",
+      "resolvedFontSize": 42,
+      "resolvedTextStyle": {
+        "fontSize": 42,
+        "typeface": "+mn-lt",
+        "color": "#E63946",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "+94%"
+          }
+        ]
+      },
+      "paragraphs": [
         {
-          "index": 4,
-          "text": "- USA and UK Muslim updates",
+          "index": 1,
+          "text": "+94%",
           "resolvedTextStyle": {
-            "fontSize": 27,
-            "color": "#F7F8F2",
+            "fontSize": 42,
+            "color": "#E63946",
+            "bold": true,
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "- USA and UK Muslim updates",
-              "fontSize": 27,
-              "color": "#F7F8F2",
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 5,
-          "text": "- Accidents, safety alerts, and major world stories",
-          "resolvedTextStyle": {
-            "fontSize": 27,
-            "color": "#F7F8F2",
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Accidents, safety alerts, and major world stories",
-              "fontSize": 27,
-              "color": "#F7F8F2",
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 6,
-          "text": "- Short dawah reflections tied to real life",
-          "resolvedTextStyle": {
-            "fontSize": 27,
-            "color": "#F7F8F2",
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Short dawah reflections tied to real life",
-              "fontSize": 27,
-              "color": "#F7F8F2",
+              "text": "+94%",
+              "fontSize": 42,
+              "color": "#E63946",
+              "bold": true,
               "alignment": "left"
             }
           ],
@@ -357,37 +337,731 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8jqh0fep",
+      "aid": "sh/0je9cvix",
       "id": "6",
       "bbox": [
-        0,
-        660,
-        1280,
-        60
+        98,
+        329,
+        288,
+        110
       ],
       "geometry": "rect",
-      "fillColor": "#D8A82F",
-      "lineColor": "#D8A82F",
+      "text": "Canada: police-reported hate crimes\ntargeting Muslim populations\nrose to 211 in 2023.",
+      "textPreview": "Canada: police-reported hate crimes | targeting Muslim populations | rose to 211 in 2023.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#101820",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Canada: police-reported hate"
+          },
+          {
+            "index": 2,
+            "text": "crimes"
+          },
+          {
+            "index": 3,
+            "text": "targeting Muslim"
+          },
+          {
+            "index": 4,
+            "text": "populations"
+          },
+          {
+            "index": 5,
+            "text": "rose to 211 in 2023."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Canada: police-reported hate crimes",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Canada: police-reported hate crimes",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "targeting Muslim populations",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "targeting Muslim populations",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "rose to 211 in 2023.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "rose to 211 in 2023.",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
       "lineWidth": 0
     },
     {
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/x4nap4r6",
+      "aid": "sh/t47y1kre",
       "id": "7",
       "bbox": [
+        470,
+        235,
+        340,
+        220
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#DDE7E1",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i9s36hcr",
+      "id": "8",
+      "bbox": [
+        496,
+        259,
+        288,
+        62
+      ],
+      "geometry": "rect",
+      "text": "3,866",
+      "textPreview": "3,866",
+      "resolvedFontSize": 42,
+      "resolvedTextStyle": {
+        "fontSize": 42,
+        "typeface": "+mn-lt",
+        "color": "#0D6B4B",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "3,866"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "3,866",
+          "resolvedTextStyle": {
+            "fontSize": 42,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "3,866",
+              "fontSize": 42,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bulwval8",
+      "id": "9",
+      "bbox": [
+        496,
+        329,
+        288,
+        110
+      ],
+      "geometry": "rect",
+      "text": "England and Wales: religious hate crimes\ntargeted against Muslims in the year\nending March 2024.",
+      "textPreview": "England and Wales: religious hate crimes | targeted against Muslims in the year | ending March 2024.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#101820",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "England and Wales: religious"
+          },
+          {
+            "index": 2,
+            "text": "hate crimes"
+          },
+          {
+            "index": 3,
+            "text": "targeted against Muslims in"
+          },
+          {
+            "index": 4,
+            "text": "the year"
+          },
+          {
+            "index": 5,
+            "text": "ending March 2024."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "England and Wales: religious hate crimes",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "England and Wales: religious hate crimes",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "targeted against Muslims in the year",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "targeted against Muslims in the year",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "ending March 2024.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ending March 2024.",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j6tovaho",
+      "id": "10",
+      "bbox": [
+        868,
+        235,
+        340,
+        220
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#DDE7E1",
+      "lineWidth": 1
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ulwval87",
+      "id": "11",
+      "bbox": [
+        894,
+        259,
+        288,
+        62
+      ],
+      "geometry": "rect",
+      "text": "8,658",
+      "textPreview": "8,658",
+      "resolvedFontSize": 42,
+      "resolvedTextStyle": {
+        "fontSize": 42,
+        "typeface": "+mn-lt",
+        "color": "#D8A82F",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "8,658"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "8,658",
+          "resolvedTextStyle": {
+            "fontSize": 42,
+            "color": "#D8A82F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "8,658",
+              "fontSize": 42,
+              "color": "#D8A82F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfa9w3m",
+      "id": "12",
+      "bbox": [
+        894,
+        329,
+        288,
+        110
+      ],
+      "geometry": "rect",
+      "text": "United States: CAIR said it received\na record number of complaints\nin 2024.",
+      "textPreview": "United States: CAIR said it received | a record number of complaints | in 2024.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#101820",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "United States: CAIR said it"
+          },
+          {
+            "index": 2,
+            "text": "received"
+          },
+          {
+            "index": 3,
+            "text": "a record number of"
+          },
+          {
+            "index": 4,
+            "text": "complaints"
+          },
+          {
+            "index": 5,
+            "text": "in 2024."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "United States: CAIR said it received",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "United States: CAIR said it received",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "a record number of complaints",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "a record number of complaints",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "in 2024.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#101820",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "in 2024.",
+              "fontSize": 22,
+              "color": "#101820",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "13",
+      "bbox": [
+        120,
+        486,
+        1040,
+        76
+      ],
+      "geometry": "rect",
+      "text": "Power TV’s response is not panic.\nIt is awareness, verification, and community service.",
+      "textPreview": "Power TV’s response is not panic. | It is awareness, verification, and community service.",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "fontSize": 28,
+        "typeface": "+mn-lt",
+        "color": "#061F1A",
+        "bold": true,
+        "alignment": "center",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Power TV’s response is not panic."
+          },
+          {
+            "index": 2,
+            "text": "It is awareness, verification, and community service."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Power TV’s response is not panic.",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "color": "#061F1A",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Power TV’s response is not panic.",
+              "fontSize": 28,
+              "color": "#061F1A",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "It is awareness, verification, and community service.",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "color": "#061F1A",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "It is awareness, verification, and community service.",
+              "fontSize": 28,
+              "color": "#061F1A",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ji5snelo",
+      "id": "14",
+      "bbox": [
         72,
-        675,
+        610,
+        1120,
+        46
+      ],
+      "geometry": "rect",
+      "text": "Sources: Statistics Canada, UK Home Office,\nAssociated Press reporting citing CAIR complaint data.",
+      "textPreview": "Sources: Statistics Canada, UK Home Office, | Associated Press reporting citing CAIR complaint data.",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#52645E",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sources: Statistics Canada, UK Home Office,"
+          },
+          {
+            "index": 2,
+            "text": "Associated Press reporting citing CAIR complaint data."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sources: Statistics Canada, UK Home Office,",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#52645E",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sources: Statistics Canada, UK Home Office,",
+              "fontSize": 15,
+              "color": "#52645E",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "Associated Press reporting citing CAIR complaint data.",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#52645E",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Associated Press reporting citing CAIR complaint data.",
+              "fontSize": 15,
+              "color": "#52645E",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "15",
+      "bbox": [
+        0,
+        664,
+        1280,
+        56
+      ],
+      "geometry": "rect",
+      "fillColor": "#061F1A",
+      "lineColor": "#061F1A",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kre1w7m",
+      "id": "16",
+      "bbox": [
+        72,
+        681,
         760,
-        26
+        24
       ],
       "geometry": "rect",
       "text": "POWER TV | News With Purpose",
       "textPreview": "POWER TV | News With Purpose",
-      "resolvedFontSize": 18,
+      "resolvedFontSize": 17,
       "resolvedTextStyle": {
-        "fontSize": 18,
+        "fontSize": 17,
         "typeface": "+mn-lt",
         "color": "#FFFFFF",
         "bold": true,
@@ -413,7 +1087,7 @@
           "index": 1,
           "text": "POWER TV | News With Purpose",
           "resolvedTextStyle": {
-            "fontSize": 18,
+            "fontSize": 17,
             "color": "#FFFFFF",
             "bold": true,
             "alignment": "left"
@@ -422,7 +1096,7 @@
             {
               "index": 1,
               "text": "POWER TV | News With Purpose",
-              "fontSize": 18,
+              "fontSize": 17,
               "color": "#FFFFFF",
               "bold": true,
               "alignment": "left"

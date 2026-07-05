@@ -2,15 +2,14 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/vh05dn",
-    "id": "vh05dn",
+    "aid": "sl/43tod0",
+    "id": "43tod0",
     "slide": 6,
-    "layoutId": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+    "layoutId": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+    "masterLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
     "masterLayoutName": "Master",
-    "backgroundColor": "#F7F8F2",
     "frame": {
       "left": 0,
       "top": 0,
@@ -45,15 +44,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+      "id": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "parentLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "id": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -62,24 +61,372 @@
   "elements": [
     {
       "order": 1,
-      "kind": "shape",
+      "kind": "image",
       "scope": "slide",
-      "aid": "sh/je9cvixc",
+      "aid": "im/fil0rqd4",
       "id": "1",
       "bbox": [
-        72,
-        64,
-        900,
-        70
+        0,
+        0,
+        1280,
+        720
+      ],
+      "alt": "Power TV presentation visual",
+      "contentType": "image/png",
+      "imageFit": "cover",
+      "asset": {
+        "assetId": "a5cff9eb-2b88-4403-aff7-bafcd29308a5",
+        "contentType": "image/png",
+        "byteLength": 2258000
+      }
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "2",
+      "bbox": [
+        650,
+        0,
+        630,
+        720
       ],
       "geometry": "rect",
-      "text": "First week publishing plan",
-      "textPreview": "First week publishing plan",
+      "fillColor": "rgba(6, 31, 26, 0.88)",
+      "lineColor": "rgba(6, 31, 26, 0.88)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/xobm58z2",
+      "id": "3",
+      "bbox": [
+        72,
+        54,
+        82,
+        82
+      ],
+      "alt": "Power TV logo",
+      "contentType": "image/png",
+      "imageFit": "contain",
+      "asset": {
+        "assetId": "e463a9e7-edca-436f-8157-4afa11761ed3",
+        "contentType": "image/png",
+        "byteLength": 32933
+      }
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "4",
+      "bbox": [
+        705,
+        90,
+        500,
+        130
+      ],
+      "geometry": "rect",
+      "text": "Short videos can carry serious news",
+      "textPreview": "Short videos can carry serious news",
       "resolvedFontSize": 52,
       "resolvedTextStyle": {
         "fontSize": 52,
         "typeface": "+mn-lt",
-        "color": "#061F1A",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Short videos can carry"
+          },
+          {
+            "index": 2,
+            "text": "serious news"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Short videos can carry serious news",
+          "resolvedTextStyle": {
+            "fontSize": 52,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Short videos can carry serious news",
+              "fontSize": 52,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "5",
+      "bbox": [
+        705,
+        244,
+        210,
+        7
+      ],
+      "geometry": "rect",
+      "fillColor": "#D8A82F",
+      "lineColor": "#D8A82F",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "6",
+      "bbox": [
+        705,
+        292,
+        505,
+        260
+      ],
+      "geometry": "rect",
+      "text": "20 to 40 seconds\nClear headline\nDate and location\nSource on screen\nWhy it matters\nSubscribe and share",
+      "textPreview": "20 to 40 seconds | Clear headline | Date and location | Source on screen | Why it matters | Subscribe and share",
+      "resolvedFontSize": 31,
+      "resolvedTextStyle": {
+        "fontSize": 31,
+        "typeface": "+mn-lt",
+        "color": "#F7F8F2",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 6,
+        "lines": [
+          {
+            "index": 1,
+            "text": "20 to 40 seconds"
+          },
+          {
+            "index": 2,
+            "text": "Clear headline"
+          },
+          {
+            "index": 3,
+            "text": "Date and location"
+          },
+          {
+            "index": 4,
+            "text": "Source on screen"
+          },
+          {
+            "index": 5,
+            "text": "Why it matters"
+          },
+          {
+            "index": 6,
+            "text": "Subscribe and share"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "20 to 40 seconds",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "20 to 40 seconds",
+              "fontSize": 31,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "Clear headline",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Clear headline",
+              "fontSize": 31,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "Date and location",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Date and location",
+              "fontSize": 31,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "Source on screen",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Source on screen",
+              "fontSize": 31,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 5,
+          "text": "Why it matters",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Why it matters",
+              "fontSize": 31,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "Subscribe and share",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Subscribe and share",
+              "fontSize": 31,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "7",
+      "bbox": [
+        0,
+        664,
+        1280,
+        56
+      ],
+      "geometry": "rect",
+      "fillColor": "#061F1A",
+      "lineColor": "#061F1A",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zed8v6ps",
+      "id": "8",
+      "bbox": [
+        72,
+        681,
+        760,
+        24
+      ],
+      "geometry": "rect",
+      "text": "POWER TV | News With Purpose",
+      "textPreview": "POWER TV | News With Purpose",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
         "bold": true,
         "alignment": "left",
         "insets": {
@@ -94,26 +441,26 @@
         "lines": [
           {
             "index": 1,
-            "text": "First week publishing plan"
+            "text": "POWER TV | News With Purpose"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "First week publishing plan",
+          "text": "POWER TV | News With Purpose",
           "resolvedTextStyle": {
-            "fontSize": 52,
-            "color": "#061F1A",
+            "fontSize": 17,
+            "color": "#FFFFFF",
             "bold": true,
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "First week publishing plan",
-              "fontSize": 52,
-              "color": "#061F1A",
+              "text": "POWER TV | News With Purpose",
+              "fontSize": 17,
+              "color": "#FFFFFF",
               "bold": true,
               "alignment": "left"
             }
@@ -122,257 +469,6 @@
         }
       ],
       "lineWidth": 0
-    },
-    {
-      "order": 2,
-      "kind": "shape",
-      "scope": "slide",
-      "aid": "sh/8z25kb6x",
-      "id": "2",
-      "bbox": [
-        92,
-        170,
-        900,
-        330
-      ],
-      "geometry": "rect",
-      "text": "- Launch intro and channel promise\n- Palestine Watch intro\n- Bangladesh Desk intro\n- Canada community safety format\n- Daily roundup format\n- Short dawah reflection\n- Weekly recap and subscriber thank-you",
-      "textPreview": "- Launch intro and channel promise | - Palestine Watch intro | - Bangladesh Desk intro | - Canada community safety format | - Daily round...",
-      "resolvedFontSize": 30,
-      "resolvedTextStyle": {
-        "fontSize": 30,
-        "typeface": "+mn-lt",
-        "color": "#101820",
-        "bold": true,
-        "alignment": "left",
-        "insets": {
-          "top": 4.8,
-          "right": 9.6,
-          "bottom": 4.8,
-          "left": 9.6
-        }
-      },
-      "textLayout": {
-        "lineCount": 7,
-        "lines": [
-          {
-            "index": 1,
-            "text": "- Launch intro and channel promise"
-          },
-          {
-            "index": 2,
-            "text": "- Palestine Watch intro"
-          },
-          {
-            "index": 3,
-            "text": "- Bangladesh Desk intro"
-          },
-          {
-            "index": 4,
-            "text": "- Canada community safety format"
-          },
-          {
-            "index": 5,
-            "text": "- Daily roundup format"
-          },
-          {
-            "index": 6,
-            "text": "- Short dawah reflection"
-          },
-          {
-            "index": 7,
-            "text": "- Weekly recap and subscriber thank-you"
-          }
-        ]
-      },
-      "paragraphs": [
-        {
-          "index": 1,
-          "text": "- Launch intro and channel promise",
-          "resolvedTextStyle": {
-            "fontSize": 30,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Launch intro and channel promise",
-              "fontSize": 30,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 2,
-          "text": "- Palestine Watch intro",
-          "resolvedTextStyle": {
-            "fontSize": 30,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Palestine Watch intro",
-              "fontSize": 30,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 3,
-          "text": "- Bangladesh Desk intro",
-          "resolvedTextStyle": {
-            "fontSize": 30,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Bangladesh Desk intro",
-              "fontSize": 30,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 4,
-          "text": "- Canada community safety format",
-          "resolvedTextStyle": {
-            "fontSize": 30,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Canada community safety format",
-              "fontSize": 30,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 5,
-          "text": "- Daily roundup format",
-          "resolvedTextStyle": {
-            "fontSize": 30,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Daily roundup format",
-              "fontSize": 30,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 6,
-          "text": "- Short dawah reflection",
-          "resolvedTextStyle": {
-            "fontSize": 30,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Short dawah reflection",
-              "fontSize": 30,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 7,
-          "text": "- Weekly recap and subscriber thank-you",
-          "resolvedTextStyle": {
-            "fontSize": 30,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "- Weekly recap and subscriber thank-you",
-              "fontSize": 30,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        }
-      ],
-      "lineWidth": 0
-    },
-    {
-      "order": 3,
-      "kind": "shape",
-      "scope": "slide",
-      "aid": "sh/1gvy90je",
-      "id": "3",
-      "bbox": [
-        72,
-        560,
-        880,
-        8
-      ],
-      "geometry": "rect",
-      "fillColor": "#D8A82F",
-      "lineColor": "#D8A82F",
-      "lineWidth": 0
-    },
-    {
-      "order": 4,
-      "kind": "image",
-      "scope": "slide",
-      "aid": "im/nuxc3ylc",
-      "id": "4",
-      "bbox": [
-        1030,
-        64,
-        120,
-        120
-      ],
-      "alt": "Power TV logo",
-      "contentType": "image/png",
-      "imageFit": "contain",
-      "asset": {
-        "assetId": "5179ecfd-81dc-4ed6-bbd2-608eb3adcb06",
-        "contentType": "image/png",
-        "byteLength": 32933
-      }
     }
   ],
   "composeRuns": []

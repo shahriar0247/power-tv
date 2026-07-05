@@ -2,15 +2,15 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/6axpwx",
-    "id": "6axpwx",
+    "aid": "sl/ob6f0f",
+    "id": "ob6f0f",
     "slide": 5,
-    "layoutId": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+    "layoutId": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+    "masterLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
     "masterLayoutName": "Master",
-    "backgroundColor": "#061F1A",
+    "backgroundColor": "#F7F8F2",
     "frame": {
       "left": 0,
       "top": 0,
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+      "id": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "parentLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "id": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kjm1cfa9",
+      "aid": "sh/vixczed8",
       "id": "1",
       "bbox": [
         0,
@@ -73,68 +73,30 @@
         720
       ],
       "geometry": "rect",
-      "fillColor": "#061F1A",
-      "lineColor": "#061F1A",
+      "fillColor": "#F7F8F2",
+      "lineColor": "#F7F8F2",
       "lineWidth": 0
     },
     {
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/r2p8nqxs",
+      "aid": "sh/k3q5o7qp",
       "id": "2",
       "bbox": [
-        0,
-        0,
-        520,
-        720
+        72,
+        58,
+        940,
+        72
       ],
       "geometry": "rect",
-      "fillColor": "#0D6B4B",
-      "lineColor": "#0D6B4B",
-      "lineWidth": 0
-    },
-    {
-      "order": 3,
-      "kind": "image",
-      "scope": "slide",
-      "aid": "im/nqxs72x4",
-      "id": "3",
-      "bbox": [
-        72,
-        54,
-        88,
-        88
-      ],
-      "alt": "Power TV logo",
-      "contentType": "image/png",
-      "imageFit": "contain",
-      "asset": {
-        "assetId": "f1f1337a-0f6d-48ca-a666-c005f03e09f6",
-        "contentType": "image/png",
-        "byteLength": 32933
-      }
-    },
-    {
-      "order": 4,
-      "kind": "shape",
-      "scope": "slide",
-      "aid": "sh/9gr2p8nq",
-      "id": "4",
-      "bbox": [
-        72,
-        176,
-        700,
-        70
-      ],
-      "geometry": "rect",
-      "text": "Booth launch flow",
-      "textPreview": "Booth launch flow",
+      "text": "What Power TV will cover",
+      "textPreview": "What Power TV will cover",
       "resolvedFontSize": 54,
       "resolvedTextStyle": {
         "fontSize": 54,
         "typeface": "+mn-lt",
-        "color": "#FFFFFF",
+        "color": "#061F1A",
         "bold": true,
         "alignment": "left",
         "insets": {
@@ -149,26 +111,26 @@
         "lines": [
           {
             "index": 1,
-            "text": "Booth launch flow"
+            "text": "What Power TV will cover"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Booth launch flow",
+          "text": "What Power TV will cover",
           "resolvedTextStyle": {
             "fontSize": 54,
-            "color": "#FFFFFF",
+            "color": "#061F1A",
             "bold": true,
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "Booth launch flow",
+              "text": "What Power TV will cover",
               "fontSize": 54,
-              "color": "#FFFFFF",
+              "color": "#061F1A",
               "bold": true,
               "alignment": "left"
             }
@@ -179,26 +141,573 @@
       "lineWidth": 0
     },
     {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/donyd0z6",
+      "id": "3",
+      "bbox": [
+        72,
+        130,
+        740,
+        62
+      ],
+      "geometry": "rect",
+      "text": "A focused daily mix\nfor Muslim viewers",
+      "textPreview": "A focused daily mix | for Muslim viewers",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#0D6B4B",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "A focused daily mix"
+          },
+          {
+            "index": 2,
+            "text": "for Muslim viewers"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A focused daily mix",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "A focused daily mix",
+              "fontSize": 30,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "for Muslim viewers",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "for Muslim viewers",
+              "fontSize": 30,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "4",
+      "bbox": [
+        72,
+        210,
+        350,
+        165
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.92)",
+      "lineColor": "#DBE7DF",
+      "lineWidth": 1
+    },
+    {
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gvy90je9",
+      "aid": "sh/val87ed8",
       "id": "5",
       "bbox": [
-        74,
-        275,
-        720,
-        135
+        94,
+        230,
+        306,
+        34
       ],
       "geometry": "rect",
-      "text": "Display the promo, show the QR code,\nask each visitor to subscribe, and invite\nverified community news tips.",
-      "textPreview": "Display the promo, show the QR code, | ask each visitor to subscribe, and invite | verified community news tips.",
-      "resolvedFontSize": 31,
+      "text": "Community Safety",
+      "textPreview": "Community Safety",
+      "resolvedFontSize": 24,
       "resolvedTextStyle": {
-        "fontSize": 31,
+        "fontSize": 24,
         "typeface": "+mn-lt",
-        "color": "#F7F8F2",
+        "color": "#0D6B4B",
         "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Community Safety"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Community Safety",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Community Safety",
+              "fontSize": 24,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "6",
+      "bbox": [
+        94,
+        276,
+        306,
+        84
+      ],
+      "geometry": "rect",
+      "text": "Mosque safety, hate-crime awareness,\naccidents, weather, scams,\nand public alerts.",
+      "textPreview": "Mosque safety, hate-crime awareness, | accidents, weather, scams, | and public alerts.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#101820",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Mosque safety, hate-crime"
+          },
+          {
+            "index": 2,
+            "text": "awareness,"
+          },
+          {
+            "index": 3,
+            "text": "accidents, weather, scams,"
+          },
+          {
+            "index": 4,
+            "text": "and public alerts."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Mosque safety, hate-crime awareness,",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Mosque safety, hate-crime awareness,",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "accidents, weather, scams,",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "accidents, weather, scams,",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "and public alerts.",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "and public alerts.",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcbulwva",
+      "id": "7",
+      "bbox": [
+        465,
+        210,
+        350,
+        165
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.92)",
+      "lineColor": "#DBE7DF",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2lszqtcj",
+      "id": "8",
+      "bbox": [
+        487,
+        230,
+        306,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Palestine Watch",
+      "textPreview": "Palestine Watch",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "color": "#0D6B4B",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Palestine Watch"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Palestine Watch",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Palestine Watch",
+              "fontSize": 24,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v6psfil0",
+      "id": "9",
+      "bbox": [
+        487,
+        276,
+        306,
+        84
+      ],
+      "geometry": "rect",
+      "text": "Humanitarian updates, advocacy, relief,\npublic statements, and verified\ndevelopments.",
+      "textPreview": "Humanitarian updates, advocacy, relief, | public statements, and verified | developments.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#101820",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Humanitarian updates, advocacy,"
+          },
+          {
+            "index": 2,
+            "text": "relief,"
+          },
+          {
+            "index": 3,
+            "text": "public statements, and verified"
+          },
+          {
+            "index": 4,
+            "text": "developments."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Humanitarian updates, advocacy, relief,",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Humanitarian updates, advocacy, relief,",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "public statements, and verified",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "public statements, and verified",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "developments.",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "developments.",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq1oryts",
+      "id": "10",
+      "bbox": [
+        858,
+        210,
+        350,
+        165
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.92)",
+      "lineColor": "#DBE7DF",
+      "lineWidth": 1
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m58z25kb",
+      "id": "11",
+      "bbox": [
+        880,
+        230,
+        306,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Bangladesh Desk",
+      "textPreview": "Bangladesh Desk",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "color": "#0D6B4B",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Bangladesh Desk"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Bangladesh Desk",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Bangladesh Desk",
+              "fontSize": 24,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "12",
+      "bbox": [
+        880,
+        276,
+        306,
+        84
+      ],
+      "geometry": "rect",
+      "text": "Politics, economy, diaspora issues,\ndisasters, student news,\nand community concerns.",
+      "textPreview": "Politics, economy, diaspora issues, | disasters, student news, | and community concerns.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#101820",
         "alignment": "left",
         "insets": {
           "top": 4.8,
@@ -212,35 +721,33 @@
         "lines": [
           {
             "index": 1,
-            "text": "Display the promo, show the QR code,"
+            "text": "Politics, economy, diaspora issues,"
           },
           {
             "index": 2,
-            "text": "ask each visitor to subscribe, and invite"
+            "text": "disasters, student news,"
           },
           {
             "index": 3,
-            "text": "verified community news tips."
+            "text": "and community concerns."
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Display the promo, show the QR code,",
+          "text": "Politics, economy, diaspora issues,",
           "resolvedTextStyle": {
-            "fontSize": 31,
-            "color": "#F7F8F2",
-            "bold": true,
+            "fontSize": 19,
+            "color": "#101820",
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "Display the promo, show the QR code,",
-              "fontSize": 31,
-              "color": "#F7F8F2",
-              "bold": true,
+              "text": "Politics, economy, diaspora issues,",
+              "fontSize": 19,
+              "color": "#101820",
               "alignment": "left"
             }
           ],
@@ -248,20 +755,18 @@
         },
         {
           "index": 2,
-          "text": "ask each visitor to subscribe, and invite",
+          "text": "disasters, student news,",
           "resolvedTextStyle": {
-            "fontSize": 31,
-            "color": "#F7F8F2",
-            "bold": true,
+            "fontSize": 19,
+            "color": "#101820",
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "ask each visitor to subscribe, and invite",
-              "fontSize": 31,
-              "color": "#F7F8F2",
-              "bold": true,
+              "text": "disasters, student news,",
+              "fontSize": 19,
+              "color": "#101820",
               "alignment": "left"
             }
           ],
@@ -269,20 +774,18 @@
         },
         {
           "index": 3,
-          "text": "verified community news tips.",
+          "text": "and community concerns.",
           "resolvedTextStyle": {
-            "fontSize": 31,
-            "color": "#F7F8F2",
-            "bold": true,
+            "fontSize": 19,
+            "color": "#101820",
             "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "verified community news tips.",
-              "fontSize": 31,
-              "color": "#F7F8F2",
-              "bold": true,
+              "text": "and community concerns.",
+              "fontSize": 19,
+              "color": "#101820",
               "alignment": "left"
             }
           ],
@@ -292,48 +795,44 @@
       "lineWidth": 0
     },
     {
-      "order": 6,
-      "kind": "image",
-      "scope": "slide",
-      "aid": "im/ytsvu9kn",
-      "id": "6",
-      "bbox": [
-        892,
-        170,
-        250,
-        250
-      ],
-      "alt": "Power TV subscribe QR code",
-      "contentType": "image/png",
-      "imageFit": "contain",
-      "asset": {
-        "assetId": "fdea1649-a3e2-4b7c-9673-a124f6aa89dd",
-        "contentType": "image/png",
-        "byteLength": 5349
-      }
-    },
-    {
-      "order": 7,
+      "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2p8nqxs7",
-      "id": "7",
+      "aid": "sh/4byhgn29",
+      "id": "13",
       "bbox": [
-        845,
-        445,
-        345,
-        44
+        72,
+        410,
+        350,
+        165
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.92)",
+      "lineColor": "#DBE7DF",
+      "lineWidth": 1
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/b2hwfyxo",
+      "id": "14",
+      "bbox": [
+        94,
+        430,
+        306,
+        34
       ],
       "geometry": "rect",
-      "text": "Scan to subscribe",
-      "textPreview": "Scan to subscribe",
-      "resolvedFontSize": 34,
+      "text": "Canada, USA, UK",
+      "textPreview": "Canada, USA, UK",
+      "resolvedFontSize": 24,
       "resolvedTextStyle": {
-        "fontSize": 34,
+        "fontSize": 24,
         "typeface": "+mn-lt",
-        "color": "#D8A82F",
+        "color": "#0D6B4B",
         "bold": true,
-        "alignment": "center",
+        "alignment": "left",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -346,28 +845,28 @@
         "lines": [
           {
             "index": 1,
-            "text": "Scan to subscribe"
+            "text": "Canada, USA, UK"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Scan to subscribe",
+          "text": "Canada, USA, UK",
           "resolvedTextStyle": {
-            "fontSize": 34,
-            "color": "#D8A82F",
+            "fontSize": 24,
+            "color": "#0D6B4B",
             "bold": true,
-            "alignment": "center"
+            "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "Scan to subscribe",
-              "fontSize": 34,
-              "color": "#D8A82F",
+              "text": "Canada, USA, UK",
+              "fontSize": 24,
+              "color": "#0D6B4B",
               "bold": true,
-              "alignment": "center"
+              "alignment": "left"
             }
           ],
           "marginLeft": 0
@@ -376,40 +875,518 @@
       "lineWidth": 0
     },
     {
-      "order": 8,
+      "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9knih4by",
-      "id": "8",
+      "aid": "sh/mhk3q5o7",
+      "id": "15",
       "bbox": [
-        0,
-        660,
-        1280,
-        60
+        94,
+        476,
+        306,
+        84
       ],
       "geometry": "rect",
-      "fillColor": "#E63946",
-      "lineColor": "#E63946",
+      "text": "Diaspora news that affects Muslim\nfamilies, students, workers,\nand local communities.",
+      "textPreview": "Diaspora news that affects Muslim | families, students, workers, | and local communities.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#101820",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Diaspora news that affects Muslim"
+          },
+          {
+            "index": 2,
+            "text": "families, students, workers,"
+          },
+          {
+            "index": 3,
+            "text": "and local communities."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Diaspora news that affects Muslim",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Diaspora news that affects Muslim",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "families, students, workers,",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "families, students, workers,",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "and local communities.",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "and local communities.",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
       "lineWidth": 0
     },
     {
-      "order": 9,
+      "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kzupwb2h",
-      "id": "9",
+      "aid": "sh/t83itgfm",
+      "id": "16",
+      "bbox": [
+        465,
+        410,
+        350,
+        165
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.92)",
+      "lineColor": "#DBE7DF",
+      "lineWidth": 1
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "17",
+      "bbox": [
+        487,
+        430,
+        306,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Major World Stories",
+      "textPreview": "Major World Stories",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "color": "#0D6B4B",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Major World Stories"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Major World Stories",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Major World Stories",
+              "fontSize": 24,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bat47y1k",
+      "id": "18",
+      "bbox": [
+        487,
+        476,
+        306,
+        84
+      ],
+      "geometry": "rect",
+      "text": "Wars, major accidents, elections,\npublic safety, and global events\nexplained clearly.",
+      "textPreview": "Wars, major accidents, elections, | public safety, and global events | explained clearly.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#101820",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Wars, major accidents, elections,"
+          },
+          {
+            "index": 2,
+            "text": "public safety, and global events"
+          },
+          {
+            "index": 3,
+            "text": "explained clearly."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Wars, major accidents, elections,",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Wars, major accidents, elections,",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "public safety, and global events",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "public safety, and global events",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "explained clearly.",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "explained clearly.",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mp0bi9s3",
+      "id": "19",
+      "bbox": [
+        858,
+        410,
+        350,
+        165
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.92)",
+      "lineColor": "#DBE7DF",
+      "lineWidth": 1
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "20",
+      "bbox": [
+        880,
+        430,
+        306,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Dawah Reflection",
+      "textPreview": "Dawah Reflection",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "color": "#0D6B4B",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Dawah Reflection"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Dawah Reflection",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "color": "#0D6B4B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Dawah Reflection",
+              "fontSize": 24,
+              "color": "#0D6B4B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ji5snelo",
+      "id": "21",
+      "bbox": [
+        880,
+        476,
+        306,
+        84
+      ],
+      "geometry": "rect",
+      "text": "Short reminders about justice, truth,\ncharity, unity, patience,\nand service.",
+      "textPreview": "Short reminders about justice, truth, | charity, unity, patience, | and service.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#101820",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Short reminders about justice, truth,"
+          },
+          {
+            "index": 2,
+            "text": "charity, unity, patience,"
+          },
+          {
+            "index": 3,
+            "text": "and service."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Short reminders about justice, truth,",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Short reminders about justice, truth,",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "charity, unity, patience,",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "charity, unity, patience,",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "and service.",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#101820",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "and service.",
+              "fontSize": 19,
+              "color": "#101820",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3ylc7u5",
+      "id": "22",
+      "bbox": [
+        0,
+        664,
+        1280,
+        56
+      ],
+      "geometry": "rect",
+      "fillColor": "#061F1A",
+      "lineColor": "#061F1A",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kre1w7m",
+      "id": "23",
       "bbox": [
         72,
-        675,
+        681,
         760,
-        26
+        24
       ],
       "geometry": "rect",
       "text": "POWER TV | News With Purpose",
       "textPreview": "POWER TV | News With Purpose",
-      "resolvedFontSize": 18,
+      "resolvedFontSize": 17,
       "resolvedTextStyle": {
-        "fontSize": 18,
+        "fontSize": 17,
         "typeface": "+mn-lt",
         "color": "#FFFFFF",
         "bold": true,
@@ -435,7 +1412,7 @@
           "index": 1,
           "text": "POWER TV | News With Purpose",
           "resolvedTextStyle": {
-            "fontSize": 18,
+            "fontSize": 17,
             "color": "#FFFFFF",
             "bold": true,
             "alignment": "left"
@@ -444,7 +1421,7 @@
             {
               "index": 1,
               "text": "POWER TV | News With Purpose",
-              "fontSize": 18,
+              "fontSize": 17,
               "color": "#FFFFFF",
               "bold": true,
               "alignment": "left"

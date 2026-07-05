@@ -2,15 +2,14 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/xdjf6f",
-    "id": "xdjf6f",
+    "aid": "sl/tdxiex",
+    "id": "tdxiex",
     "slide": 4,
-    "layoutId": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+    "layoutId": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+    "masterLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
     "masterLayoutName": "Master",
-    "backgroundColor": "#F7F8F2",
     "frame": {
       "left": 0,
       "top": 0,
@@ -45,15 +44,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+      "id": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "parentLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "id": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -62,332 +61,85 @@
   "elements": [
     {
       "order": 1,
-      "kind": "shape",
+      "kind": "image",
       "scope": "slide",
-      "aid": "sh/u18jqh0f",
+      "aid": "im/psfil0rq",
       "id": "1",
       "bbox": [
-        72,
-        64,
-        1000,
-        70
+        0,
+        0,
+        1280,
+        720
       ],
-      "geometry": "rect",
-      "text": "Short videos make the channel grow",
-      "textPreview": "Short videos make the channel grow",
-      "resolvedFontSize": 50,
-      "resolvedTextStyle": {
-        "fontSize": 50,
-        "typeface": "+mn-lt",
-        "color": "#061F1A",
-        "bold": true,
-        "alignment": "left",
-        "insets": {
-          "top": 4.8,
-          "right": 9.6,
-          "bottom": 4.8,
-          "left": 9.6
-        }
-      },
-      "textLayout": {
-        "lineCount": 1,
-        "lines": [
-          {
-            "index": 1,
-            "text": "Short videos make the channel grow"
-          }
-        ]
-      },
-      "paragraphs": [
-        {
-          "index": 1,
-          "text": "Short videos make the channel grow",
-          "resolvedTextStyle": {
-            "fontSize": 50,
-            "color": "#061F1A",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "Short videos make the channel grow",
-              "fontSize": 50,
-              "color": "#061F1A",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        }
-      ],
-      "lineWidth": 0
+      "alt": "Power TV presentation visual",
+      "contentType": "image/png",
+      "imageFit": "cover",
+      "asset": {
+        "assetId": "531d8aeb-6408-42e5-aed5-6e12b8499936",
+        "contentType": "image/png",
+        "byteLength": 1653443
+      }
     },
     {
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1orytsvu",
+      "aid": "sh/re1w7mp0",
       "id": "2",
       "bbox": [
-        92,
-        180,
-        720,
-        280
+        0,
+        0,
+        1280,
+        720
       ],
       "geometry": "rect",
-      "text": "1. Hook in the first 3 seconds\n2. Confirmed facts with date and place\n3. Why it matters to Muslim viewers\n4. Source tag on screen\n5. Follow, subscribe, and share",
-      "textPreview": "1. Hook in the first 3 seconds | 2. Confirmed facts with date and place | 3. Why it matters to Muslim viewers | 4. Source tag on screen |...",
-      "resolvedFontSize": 31,
-      "resolvedTextStyle": {
-        "fontSize": 31,
-        "typeface": "+mn-lt",
-        "color": "#101820",
-        "bold": true,
-        "alignment": "left",
-        "insets": {
-          "top": 4.8,
-          "right": 9.6,
-          "bottom": 4.8,
-          "left": 9.6
-        }
-      },
-      "textLayout": {
-        "lineCount": 5,
-        "lines": [
-          {
-            "index": 1,
-            "text": "1. Hook in the first 3 seconds"
-          },
-          {
-            "index": 2,
-            "text": "2. Confirmed facts with date and place"
-          },
-          {
-            "index": 3,
-            "text": "3. Why it matters to Muslim viewers"
-          },
-          {
-            "index": 4,
-            "text": "4. Source tag on screen"
-          },
-          {
-            "index": 5,
-            "text": "5. Follow, subscribe, and share"
-          }
-        ]
-      },
-      "paragraphs": [
-        {
-          "index": 1,
-          "text": "1. Hook in the first 3 seconds",
-          "resolvedTextStyle": {
-            "fontSize": 31,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "1. Hook in the first 3 seconds",
-              "fontSize": 31,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 2,
-          "text": "2. Confirmed facts with date and place",
-          "resolvedTextStyle": {
-            "fontSize": 31,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "2. Confirmed facts with date and place",
-              "fontSize": 31,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 3,
-          "text": "3. Why it matters to Muslim viewers",
-          "resolvedTextStyle": {
-            "fontSize": 31,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "3. Why it matters to Muslim viewers",
-              "fontSize": 31,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 4,
-          "text": "4. Source tag on screen",
-          "resolvedTextStyle": {
-            "fontSize": 31,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "4. Source tag on screen",
-              "fontSize": 31,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        },
-        {
-          "index": 5,
-          "text": "5. Follow, subscribe, and share",
-          "resolvedTextStyle": {
-            "fontSize": 31,
-            "color": "#101820",
-            "bold": true,
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "5. Follow, subscribe, and share",
-              "fontSize": 31,
-              "color": "#101820",
-              "bold": true,
-              "alignment": "left"
-            }
-          ],
-          "marginLeft": 0
-        }
-      ],
+      "fillColor": "rgba(6, 31, 26, 0.72)",
+      "lineColor": "rgba(6, 31, 26, 0.72)",
       "lineWidth": 0
     },
     {
       "order": 3,
-      "kind": "shape",
+      "kind": "image",
       "scope": "slide",
-      "aid": "sh/c7u54zid",
+      "aid": "im/7mp0bi9s",
       "id": "3",
       "bbox": [
-        880,
-        154,
-        260,
-        390
+        72,
+        54,
+        86,
+        86
       ],
-      "geometry": "roundRect",
-      "fillColor": "#061F1A",
-      "lineColor": "#0D6B4B",
-      "lineWidth": 4
+      "alt": "Power TV logo",
+      "contentType": "image/png",
+      "imageFit": "contain",
+      "asset": {
+        "assetId": "e7068184-5814-427a-9abe-42941f9bec2b",
+        "contentType": "image/png",
+        "byteLength": 32933
+      }
     },
     {
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/judg7ads",
+      "aid": "sh/9w3m94fu",
       "id": "4",
       "bbox": [
-        912,
-        245,
-        200,
-        58
+        72,
+        160,
+        870,
+        72
       ],
       "geometry": "rect",
-      "text": "20-40 sec",
-      "textPreview": "20-40 sec",
-      "resolvedFontSize": 42,
+      "text": "We turn attention into useful coverage",
+      "textPreview": "We turn attention into useful coverage",
+      "resolvedFontSize": 54,
       "resolvedTextStyle": {
-        "fontSize": 42,
-        "typeface": "+mn-lt",
-        "color": "#D8A82F",
-        "bold": true,
-        "alignment": "center",
-        "insets": {
-          "top": 4.8,
-          "right": 9.6,
-          "bottom": 4.8,
-          "left": 9.6
-        }
-      },
-      "textLayout": {
-        "lineCount": 1,
-        "lines": [
-          {
-            "index": 1,
-            "text": "20-40 sec"
-          }
-        ]
-      },
-      "paragraphs": [
-        {
-          "index": 1,
-          "text": "20-40 sec",
-          "resolvedTextStyle": {
-            "fontSize": 42,
-            "color": "#D8A82F",
-            "bold": true,
-            "alignment": "center"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "20-40 sec",
-              "fontSize": 42,
-              "color": "#D8A82F",
-              "bold": true,
-              "alignment": "center"
-            }
-          ],
-          "marginLeft": 0
-        }
-      ],
-      "lineWidth": 0
-    },
-    {
-      "order": 5,
-      "kind": "shape",
-      "scope": "slide",
-      "aid": "sh/u9knih4b",
-      "id": "5",
-      "bbox": [
-        912,
-        340,
-        200,
-        100
-      ],
-      "geometry": "rect",
-      "text": "YouTube Shorts\nFacebook Reels",
-      "textPreview": "YouTube Shorts | Facebook Reels",
-      "resolvedFontSize": 25,
-      "resolvedTextStyle": {
-        "fontSize": 25,
+        "fontSize": 54,
         "typeface": "+mn-lt",
         "color": "#FFFFFF",
         "bold": true,
-        "alignment": "center",
+        "alignment": "left",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -400,53 +152,351 @@
         "lines": [
           {
             "index": 1,
-            "text": "YouTube Shorts"
+            "text": "We turn attention into useful"
           },
           {
             "index": 2,
-            "text": "Facebook Reels"
+            "text": "coverage"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "YouTube Shorts",
+          "text": "We turn attention into useful coverage",
           "resolvedTextStyle": {
-            "fontSize": 25,
+            "fontSize": 54,
             "color": "#FFFFFF",
             "bold": true,
-            "alignment": "center"
+            "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "YouTube Shorts",
-              "fontSize": 25,
+              "text": "We turn attention into useful coverage",
+              "fontSize": 54,
               "color": "#FFFFFF",
               "bold": true,
-              "alignment": "center"
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kb6xkf6d",
+      "id": "5",
+      "bbox": [
+        72,
+        265,
+        720,
+        42
+      ],
+      "geometry": "rect",
+      "text": "Every story should answer three questions for viewers:",
+      "textPreview": "Every story should answer three questions for viewers:",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#D8A82F",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Every story should answer three questions for viewers:"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Every story should answer three questions for viewers:",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#D8A82F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Every story should answer three questions for viewers:",
+              "fontSize": 30,
+              "color": "#D8A82F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rqd4vmtw",
+      "id": "6",
+      "bbox": [
+        102,
+        335,
+        760,
+        150
+      ],
+      "geometry": "rect",
+      "text": "What happened?\nWhy does it matter?\nWhat should our community know or do?",
+      "textPreview": "What happened? | Why does it matter? | What should our community know or do?",
+      "resolvedFontSize": 36,
+      "resolvedTextStyle": {
+        "fontSize": 36,
+        "typeface": "+mn-lt",
+        "color": "#F7F8F2",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "What happened?"
+          },
+          {
+            "index": 2,
+            "text": "Why does it matter?"
+          },
+          {
+            "index": 3,
+            "text": "What should our community know or do?"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "What happened?",
+          "resolvedTextStyle": {
+            "fontSize": 36,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "What happened?",
+              "fontSize": 36,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
             }
           ],
           "marginLeft": 0
         },
         {
           "index": 2,
-          "text": "Facebook Reels",
+          "text": "Why does it matter?",
           "resolvedTextStyle": {
-            "fontSize": 25,
-            "color": "#FFFFFF",
+            "fontSize": 36,
+            "color": "#F7F8F2",
             "bold": true,
-            "alignment": "center"
+            "alignment": "left"
           },
           "runs": [
             {
               "index": 1,
-              "text": "Facebook Reels",
-              "fontSize": 25,
+              "text": "Why does it matter?",
+              "fontSize": 36,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "What should our community know or do?",
+          "resolvedTextStyle": {
+            "fontSize": 36,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "What should our community know or do?",
+              "fontSize": 36,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/25kb6xkf",
+      "id": "7",
+      "bbox": [
+        72,
+        535,
+        720,
+        42
+      ],
+      "geometry": "rect",
+      "text": "That is how news becomes service.",
+      "textPreview": "That is how news becomes service.",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "That is how news becomes service."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "That is how news becomes service.",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "That is how news becomes service.",
+              "fontSize": 30,
               "color": "#FFFFFF",
               "bold": true,
-              "alignment": "center"
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94fu18jq",
+      "id": "8",
+      "bbox": [
+        0,
+        664,
+        1280,
+        56
+      ],
+      "geometry": "rect",
+      "fillColor": "#061F1A",
+      "lineColor": "#061F1A",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kjm1cfa9",
+      "id": "9",
+      "bbox": [
+        72,
+        681,
+        760,
+        24
+      ],
+      "geometry": "rect",
+      "text": "POWER TV | News With Purpose",
+      "textPreview": "POWER TV | News With Purpose",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "POWER TV | News With Purpose"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "POWER TV | News With Purpose",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "POWER TV | News With Purpose",
+              "fontSize": 17,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
             }
           ],
           "marginLeft": 0

@@ -1,33 +1,41 @@
 # GitHub Upload Steps
 
-This folder is already prepared as a Git repository.
+The local launch kit is already a Git repository and already has a commit.
 
-If a GitHub repository already exists, add it as the remote:
+Remote repository requested:
+
+`git@github.com:shahriar0247/power-tv.git`
+
+## Recommended Commands
+
+Run these from the Power TV folder:
 
 ```powershell
-git remote add origin https://github.com/YOUR_USERNAME/power-tv-launch.git
+git status
 git branch -M main
+git remote add origin git@github.com:shahriar0247/power-tv.git
 git push -u origin main
 ```
 
-If the repository does not exist yet:
+If `origin` already exists, use:
 
-1. Create a new GitHub repository named `power-tv-launch`.
-2. Do not initialize it with a README, because this project already has one.
-3. Copy the repository URL.
-4. Run the commands above with the real URL.
-
-For GitHub Pages:
-
-1. Open the repository settings.
-2. Go to Pages.
-3. Deploy from the `main` branch.
-4. Set the folder to `/site` if available. If GitHub only allows root or `/docs`, move `site/index.html` to `docs/index.html` or use a GitHub Pages action.
-
-Current QR target:
-
-```text
-https://powertvnews.github.io/launch
+```powershell
+git remote set-url origin git@github.com:shahriar0247/power-tv.git
+git push -u origin main
 ```
 
-If the final GitHub Pages URL is different, update `SUBSCRIBE_URL` in `scripts/generate_launch_assets.py`, run the asset generator again, and reprint the QR assets.
+## Important
+
+Do not re-run the starter command `echo "# power-tv" >> README.md` now. The README already contains the launch-kit overview.
+
+The current QR code still points to a placeholder:
+
+`https://powertvnews.github.io/launch`
+
+After the real GitHub Pages, YouTube, Facebook, or Linktree URL is ready, update the QR target and regenerate:
+
+```powershell
+python scripts/generate_launch_assets.py
+```
+
+Then rebuild the presentation so the QR inside the deck uses the final link.

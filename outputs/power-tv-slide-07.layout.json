@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/reyy7x",
-    "id": "reyy7x",
+    "aid": "sl/9wewbd",
+    "id": "9wewbd",
     "slide": 7,
-    "layoutId": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+    "layoutId": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+    "masterLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
     "masterLayoutName": "Master",
     "backgroundColor": "#061F1A",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+      "id": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "parentLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "id": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/e9cvixcz",
+      "aid": "sh/4fu18jqh",
       "id": "1",
       "bbox": [
         0,
@@ -79,60 +79,43 @@
     },
     {
       "order": 2,
-      "kind": "shape",
-      "scope": "slide",
-      "aid": "sh/lwval87e",
-      "id": "2",
-      "bbox": [
-        0,
-        0,
-        520,
-        720
-      ],
-      "geometry": "rect",
-      "fillColor": "#0D6B4B",
-      "lineColor": "#0D6B4B",
-      "lineWidth": 0
-    },
-    {
-      "order": 3,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/tsvu9kni",
-      "id": "3",
+      "aid": "im/m58z25kb",
+      "id": "2",
       "bbox": [
         72,
-        78,
-        136,
-        136
+        58,
+        92,
+        92
       ],
       "alt": "Power TV logo",
       "contentType": "image/png",
       "imageFit": "contain",
       "asset": {
-        "assetId": "199ce246-38eb-4f58-870b-397c40e17f02",
+        "assetId": "9adacae6-b47f-45a6-9981-aa5a2589295d",
         "contentType": "image/png",
         "byteLength": 32933
       }
     },
     {
-      "order": 4,
+      "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3itgfmlk",
-      "id": "4",
+      "aid": "sh/m94fu18j",
+      "id": "3",
       "bbox": [
-        240,
-        105,
-        850,
-        80
+        72,
+        160,
+        900,
+        68
       ],
       "geometry": "rect",
-      "text": "Subscribe. Follow. Share.",
-      "textPreview": "Subscribe. Follow. Share.",
-      "resolvedFontSize": 58,
+      "text": "Our editorial promise",
+      "textPreview": "Our editorial promise",
+      "resolvedFontSize": 56,
       "resolvedTextStyle": {
-        "fontSize": 58,
+        "fontSize": 56,
         "typeface": "+mn-lt",
         "color": "#FFFFFF",
         "bold": true,
@@ -149,16 +132,16 @@
         "lines": [
           {
             "index": 1,
-            "text": "Subscribe. Follow. Share."
+            "text": "Our editorial promise"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Subscribe. Follow. Share.",
+          "text": "Our editorial promise",
           "resolvedTextStyle": {
-            "fontSize": 58,
+            "fontSize": 56,
             "color": "#FFFFFF",
             "bold": true,
             "alignment": "left"
@@ -166,9 +149,97 @@
           "runs": [
             {
               "index": 1,
-              "text": "Subscribe. Follow. Share.",
-              "fontSize": 58,
+              "text": "Our editorial promise",
+              "fontSize": 56,
               "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xobm58z2",
+      "id": "4",
+      "bbox": [
+        72,
+        248,
+        960,
+        56
+      ],
+      "geometry": "rect",
+      "text": "Truth is part of our deen.\nSo our news must be careful before it is powerful.",
+      "textPreview": "Truth is part of our deen. | So our news must be careful before it is powerful.",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#D8A82F",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Truth is part of our deen."
+          },
+          {
+            "index": 2,
+            "text": "So our news must be careful before it is powerful."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Truth is part of our deen.",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#D8A82F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Truth is part of our deen.",
+              "fontSize": 30,
+              "color": "#D8A82F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "So our news must be careful before it is powerful.",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#D8A82F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "So our news must be careful before it is powerful.",
+              "fontSize": 30,
+              "color": "#D8A82F",
               "bold": true,
               "alignment": "left"
             }
@@ -182,20 +253,20 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ex0nuxc3",
+      "aid": "sh/83itgfml",
       "id": "5",
       "bbox": [
-        75,
-        272,
-        760,
-        128
+        96,
+        350,
+        920,
+        205
       ],
       "geometry": "rect",
-      "text": "Help Power TV become a daily Muslim news voice\nserving Canada, Bangladesh, Palestine,\nand the wider Ummah.",
-      "textPreview": "Help Power TV become a daily Muslim news voice | serving Canada, Bangladesh, Palestine, | and the wider Ummah.",
-      "resolvedFontSize": 34,
+      "text": "Verify before posting\nName sources clearly\nRespect victims and families\nAvoid racist or inflammatory language\nCorrect mistakes quickly\nServe the community, not ego",
+      "textPreview": "Verify before posting | Name sources clearly | Respect victims and families | Avoid racist or inflammatory language | Correct mistakes qu...",
+      "resolvedFontSize": 30,
       "resolvedTextStyle": {
-        "fontSize": 34,
+        "fontSize": 30,
         "typeface": "+mn-lt",
         "color": "#F7F8F2",
         "bold": true,
@@ -208,28 +279,40 @@
         }
       },
       "textLayout": {
-        "lineCount": 3,
+        "lineCount": 6,
         "lines": [
           {
             "index": 1,
-            "text": "Help Power TV become a daily Muslim news voice"
+            "text": "Verify before posting"
           },
           {
             "index": 2,
-            "text": "serving Canada, Bangladesh, Palestine,"
+            "text": "Name sources clearly"
           },
           {
             "index": 3,
-            "text": "and the wider Ummah."
+            "text": "Respect victims and families"
+          },
+          {
+            "index": 4,
+            "text": "Avoid racist or inflammatory language"
+          },
+          {
+            "index": 5,
+            "text": "Correct mistakes quickly"
+          },
+          {
+            "index": 6,
+            "text": "Serve the community, not ego"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Help Power TV become a daily Muslim news voice",
+          "text": "Verify before posting",
           "resolvedTextStyle": {
-            "fontSize": 34,
+            "fontSize": 30,
             "color": "#F7F8F2",
             "bold": true,
             "alignment": "left"
@@ -237,8 +320,8 @@
           "runs": [
             {
               "index": 1,
-              "text": "Help Power TV become a daily Muslim news voice",
-              "fontSize": 34,
+              "text": "Verify before posting",
+              "fontSize": 30,
               "color": "#F7F8F2",
               "bold": true,
               "alignment": "left"
@@ -248,9 +331,9 @@
         },
         {
           "index": 2,
-          "text": "serving Canada, Bangladesh, Palestine,",
+          "text": "Name sources clearly",
           "resolvedTextStyle": {
-            "fontSize": 34,
+            "fontSize": 30,
             "color": "#F7F8F2",
             "bold": true,
             "alignment": "left"
@@ -258,8 +341,8 @@
           "runs": [
             {
               "index": 1,
-              "text": "serving Canada, Bangladesh, Palestine,",
-              "fontSize": 34,
+              "text": "Name sources clearly",
+              "fontSize": 30,
               "color": "#F7F8F2",
               "bold": true,
               "alignment": "left"
@@ -269,9 +352,9 @@
         },
         {
           "index": 3,
-          "text": "and the wider Ummah.",
+          "text": "Respect victims and families",
           "resolvedTextStyle": {
-            "fontSize": 34,
+            "fontSize": 30,
             "color": "#F7F8F2",
             "bold": true,
             "alignment": "left"
@@ -279,8 +362,71 @@
           "runs": [
             {
               "index": 1,
-              "text": "and the wider Ummah.",
-              "fontSize": 34,
+              "text": "Respect victims and families",
+              "fontSize": 30,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "Avoid racist or inflammatory language",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Avoid racist or inflammatory language",
+              "fontSize": 30,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 5,
+          "text": "Correct mistakes quickly",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Correct mistakes quickly",
+              "fontSize": 30,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "Serve the community, not ego",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Serve the community, not ego",
+              "fontSize": 30,
               "color": "#F7F8F2",
               "bold": true,
               "alignment": "left"
@@ -293,123 +439,56 @@
     },
     {
       "order": 6,
-      "kind": "image",
+      "kind": "shape",
       "scope": "slide",
-      "aid": "im/4vmtwra5",
+      "aid": "sh/fil0rqd4",
       "id": "6",
       "bbox": [
-        890,
-        245,
-        255,
-        255
+        1015,
+        130,
+        8,
+        420
       ],
-      "alt": "Power TV subscribe QR code",
-      "contentType": "image/png",
-      "imageFit": "contain",
-      "asset": {
-        "assetId": "c4ffc1bc-a476-4f48-a9c7-ab03255908c6",
-        "contentType": "image/png",
-        "byteLength": 5349
-      }
+      "geometry": "rect",
+      "fillColor": "#D8A82F",
+      "lineColor": "#D8A82F",
+      "lineWidth": 0
     },
     {
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/w3m94fu1",
+      "aid": "sh/qxs72x4n",
       "id": "7",
       "bbox": [
-        890,
-        520,
-        255,
-        46
+        0,
+        664,
+        1280,
+        56
       ],
       "geometry": "rect",
-      "text": "Scan now",
-      "textPreview": "Scan now",
-      "resolvedFontSize": 36,
-      "resolvedTextStyle": {
-        "fontSize": 36,
-        "typeface": "+mn-lt",
-        "color": "#D8A82F",
-        "bold": true,
-        "alignment": "center",
-        "insets": {
-          "top": 4.8,
-          "right": 9.6,
-          "bottom": 4.8,
-          "left": 9.6
-        }
-      },
-      "textLayout": {
-        "lineCount": 1,
-        "lines": [
-          {
-            "index": 1,
-            "text": "Scan now"
-          }
-        ]
-      },
-      "paragraphs": [
-        {
-          "index": 1,
-          "text": "Scan now",
-          "resolvedTextStyle": {
-            "fontSize": 36,
-            "color": "#D8A82F",
-            "bold": true,
-            "alignment": "center"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "Scan now",
-              "fontSize": 36,
-              "color": "#D8A82F",
-              "bold": true,
-              "alignment": "center"
-            }
-          ],
-          "marginLeft": 0
-        }
-      ],
+      "fillColor": "#061F1A",
+      "lineColor": "#061F1A",
       "lineWidth": 0
     },
     {
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3ex0nuxc",
+      "aid": "sh/xkf6dcbu",
       "id": "8",
       "bbox": [
-        0,
-        660,
-        1280,
-        60
-      ],
-      "geometry": "rect",
-      "fillColor": "#E63946",
-      "lineColor": "#E63946",
-      "lineWidth": 0
-    },
-    {
-      "order": 9,
-      "kind": "shape",
-      "scope": "slide",
-      "aid": "sh/at47y1kr",
-      "id": "9",
-      "bbox": [
         72,
-        675,
+        681,
         760,
-        26
+        24
       ],
       "geometry": "rect",
-      "text": "Power TV | News With Purpose | Launch today",
-      "textPreview": "Power TV | News With Purpose | Launch today",
-      "resolvedFontSize": 18,
+      "text": "POWER TV | News With Purpose",
+      "textPreview": "POWER TV | News With Purpose",
+      "resolvedFontSize": 17,
       "resolvedTextStyle": {
-        "fontSize": 18,
+        "fontSize": 17,
         "typeface": "+mn-lt",
         "color": "#FFFFFF",
         "bold": true,
@@ -426,16 +505,16 @@
         "lines": [
           {
             "index": 1,
-            "text": "Power TV | News With Purpose | Launch today"
+            "text": "POWER TV | News With Purpose"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Power TV | News With Purpose | Launch today",
+          "text": "POWER TV | News With Purpose",
           "resolvedTextStyle": {
-            "fontSize": 18,
+            "fontSize": 17,
             "color": "#FFFFFF",
             "bold": true,
             "alignment": "left"
@@ -443,8 +522,8 @@
           "runs": [
             {
               "index": 1,
-              "text": "Power TV | News With Purpose | Launch today",
-              "fontSize": 18,
+              "text": "POWER TV | News With Purpose",
+              "fontSize": 17,
               "color": "#FFFFFF",
               "bold": true,
               "alignment": "left"
