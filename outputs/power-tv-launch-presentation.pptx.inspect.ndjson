@@ -1,0 +1,64 @@
+{"kind":"deck","id":"pr/9bf60a","name":"Deck"}
+{"kind":"layout","layoutId":"4d21c849-68cb-44f0-9cda-e91cf333c319","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"7316ed86-bd62-4fd4-bc5e-0d8bafc557eb","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/qewaoy","slide":1,"title":"POWER TV","textShapes":4}
+{"kind":"shape","id":"sh/87ed8bat","slide":1,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/fmlkjm1c","slide":1,"bbox":[0,0,520,720]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":1,"text":"POWER TV","textPreview":"POWER TV","textChars":8,"textLines":1,"bbox":[270,120,720,96]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":1,"text":"News With Purpose","textPreview":"News With Purpose","textChars":17,"textLines":1,"bbox":[276,225,600,52]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":1,"text":"Launching a daily Muslim community news channel\nfor Canada, USA, Bangladesh, Palestine,\nand the Ummah.","textPreview":"Launching a daily Muslim community news channel | for Canada, USA, Bangladesh, Palestine, | and the Ummah.","textChars":102,"textLines":3,"bbox":[74,360,960,120]}
+{"kind":"shape","id":"sh/qtcj6tov","slide":1,"bbox":[0,660,1280,60]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":1,"text":"Launch presentation | July 5, 2026","textPreview":"Launch presentation | July 5, 2026","textChars":34,"textLines":1,"bbox":[72,675,760,26]}
+{"kind":"image","id":"im/zed8v6ps","slide":1,"name":"","alt":"Power TV logo","bbox":[74,86,150,150]}
+{"kind":"notes","id":"nt/qewaoy","slide":1,"text":""}
+{"kind":"slide","id":"sl/x0vn51","slide":2,"title":"Why Power TV is needed","textShapes":3}
+{"kind":"textbox","id":"sh/sneloj2t","slide":2,"text":"Why Power TV is needed","textPreview":"Why Power TV is needed","textChars":22,"textLines":1,"bbox":[72,64,980,74]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":2,"text":"Muslim communities need fast, clear, verified updates\nthat speak with dignity and Islamic responsibility.","textPreview":"Muslim communities need fast, clear, verified updates | that speak with dignity and Islamic responsibility.","textChars":105,"textLines":2,"bbox":[72,170,920,92]}
+{"kind":"textbox","id":"sh/ahoza1gv","slide":2,"text":"Power TV will focus on useful short news:\ncommunity safety, Palestine, Bangladesh, local events,\nmajor world stories, and reminders that turn news into service.","textPreview":"Power TV will focus on useful short news: | community safety, Palestine, Bangladesh, local events, | major world stories, and reminders t...","textChars":160,"textLines":3,"bbox":[72,304,980,150]}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":2,"bbox":[72,520,760,8]}
+{"kind":"image","id":"im/d4vmtwra","slide":2,"name":"","alt":"Power TV logo","bbox":[1030,64,120,120]}
+{"kind":"notes","id":"nt/x0vn51","slide":2,"text":""}
+{"kind":"slide","id":"sl/9op25l","slide":3,"title":"What we will cover every day","textShapes":3}
+{"kind":"shape","id":"sh/fa9w3m94","slide":3,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/8v6psfil","slide":3,"bbox":[0,0,520,720]}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":3,"text":"What we will cover every day","textPreview":"What we will cover every day","textChars":28,"textLines":1,"bbox":[72,180,950,70]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":3,"text":"- Canada Muslim community news\n- Bangladesh Desk\n- Palestine Watch\n- USA and UK Muslim updates\n- Accidents, safety alerts, and major world stories\n- Short dawah reflections tied to real life","textPreview":"- Canada Muslim community news | - Bangladesh Desk | - Palestine Watch | - USA and UK Muslim updates | - Accidents, safety alerts, and ma...","textChars":190,"textLines":6,"bbox":[96,290,970,230]}
+{"kind":"shape","id":"sh/8jqh0fep","slide":3,"bbox":[0,660,1280,60]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":3,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,675,760,26]}
+{"kind":"image","id":"im/gfmlkjm1","slide":3,"name":"","alt":"Power TV logo","bbox":[72,54,88,88]}
+{"kind":"notes","id":"nt/9op25l","slide":3,"text":""}
+{"kind":"slide","id":"sl/xdjf6f","slide":4,"title":"Short videos make the channel grow","textShapes":4}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":4,"text":"Short videos make the channel grow","textPreview":"Short videos make the channel grow","textChars":34,"textLines":1,"bbox":[72,64,1000,70]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":4,"text":"1. Hook in the first 3 seconds\n2. Confirmed facts with date and place\n3. Why it matters to Muslim viewers\n4. Source tag on screen\n5. Follow, subscribe, and share","textPreview":"1. Hook in the first 3 seconds | 2. Confirmed facts with date and place | 3. Why it matters to Muslim viewers | 4. Source tag on screen |...","textChars":161,"textLines":5,"bbox":[92,180,720,280]}
+{"kind":"shape","id":"sh/c7u54zid","slide":4,"bbox":[880,154,260,390]}
+{"kind":"textbox","id":"sh/judg7ads","slide":4,"text":"20-40 sec","textPreview":"20-40 sec","textChars":9,"textLines":1,"bbox":[912,245,200,58]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":4,"text":"YouTube Shorts\nFacebook Reels","textPreview":"YouTube Shorts | Facebook Reels","textChars":29,"textLines":2,"bbox":[912,340,200,100]}
+{"kind":"notes","id":"nt/xdjf6f","slide":4,"text":""}
+{"kind":"slide","id":"sl/6axpwx","slide":5,"title":"Booth launch flow","textShapes":4}
+{"kind":"shape","id":"sh/kjm1cfa9","slide":5,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/r2p8nqxs","slide":5,"bbox":[0,0,520,720]}
+{"kind":"textbox","id":"sh/9gr2p8nq","slide":5,"text":"Booth launch flow","textPreview":"Booth launch flow","textChars":17,"textLines":1,"bbox":[72,176,700,70]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":5,"text":"Display the promo, show the QR code,\nask each visitor to subscribe, and invite\nverified community news tips.","textPreview":"Display the promo, show the QR code, | ask each visitor to subscribe, and invite | verified community news tips.","textChars":108,"textLines":3,"bbox":[74,275,720,135]}
+{"kind":"textbox","id":"sh/2p8nqxs7","slide":5,"text":"Scan to subscribe","textPreview":"Scan to subscribe","textChars":17,"textLines":1,"bbox":[845,445,345,44]}
+{"kind":"shape","id":"sh/9knih4by","slide":5,"bbox":[0,660,1280,60]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":5,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,675,760,26]}
+{"kind":"image","id":"im/nqxs72x4","slide":5,"name":"","alt":"Power TV logo","bbox":[72,54,88,88]}
+{"kind":"image","id":"im/ytsvu9kn","slide":5,"name":"","alt":"Power TV subscribe QR code","bbox":[892,170,250,250]}
+{"kind":"notes","id":"nt/6axpwx","slide":5,"text":""}
+{"kind":"slide","id":"sl/vh05dn","slide":6,"title":"First week publishing plan","textShapes":2}
+{"kind":"textbox","id":"sh/je9cvixc","slide":6,"text":"First week publishing plan","textPreview":"First week publishing plan","textChars":26,"textLines":1,"bbox":[72,64,900,70]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":6,"text":"- Launch intro and channel promise\n- Palestine Watch intro\n- Bangladesh Desk intro\n- Canada community safety format\n- Daily roundup format\n- Short dawah reflection\n- Weekly recap and subscriber thank-you","textPreview":"- Launch intro and channel promise | - Palestine Watch intro | - Bangladesh Desk intro | - Canada community safety format | - Daily round...","textChars":203,"textLines":7,"bbox":[92,170,900,330]}
+{"kind":"shape","id":"sh/1gvy90je","slide":6,"bbox":[72,560,880,8]}
+{"kind":"image","id":"im/nuxc3ylc","slide":6,"name":"","alt":"Power TV logo","bbox":[1030,64,120,120]}
+{"kind":"notes","id":"nt/vh05dn","slide":6,"text":""}
+{"kind":"slide","id":"sl/reyy7x","slide":7,"title":"Subscribe. Follow. Share.","textShapes":4}
+{"kind":"shape","id":"sh/e9cvixcz","slide":7,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/lwval87e","slide":7,"bbox":[0,0,520,720]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":7,"text":"Subscribe. Follow. Share.","textPreview":"Subscribe. Follow. Share.","textChars":25,"textLines":1,"bbox":[240,105,850,80]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":7,"text":"Help Power TV become a daily Muslim news voice\nserving Canada, Bangladesh, Palestine,\nand the wider Ummah.","textPreview":"Help Power TV become a daily Muslim news voice | serving Canada, Bangladesh, Palestine, | and the wider Ummah.","textChars":106,"textLines":3,"bbox":[75,272,760,128]}
+{"kind":"textbox","id":"sh/w3m94fu1","slide":7,"text":"Scan now","textPreview":"Scan now","textChars":8,"textLines":1,"bbox":[890,520,255,46]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":7,"bbox":[0,660,1280,60]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":7,"text":"Power TV | News With Purpose | Launch today","textPreview":"Power TV | News With Purpose | Launch today","textChars":43,"textLines":1,"bbox":[72,675,760,26]}
+{"kind":"image","id":"im/tsvu9kni","slide":7,"name":"","alt":"Power TV logo","bbox":[72,78,136,136]}
+{"kind":"image","id":"im/4vmtwra5","slide":7,"name":"","alt":"Power TV subscribe QR code","bbox":[890,245,255,255]}
+{"kind":"notes","id":"nt/reyy7x","slide":7,"text":""}

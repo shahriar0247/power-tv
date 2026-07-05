@@ -1,0 +1,460 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/reyy7x",
+    "id": "reyy7x",
+    "slide": 7,
+    "layoutId": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#061F1A",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "7316ed86-bd62-4fd4-bc5e-0d8bafc557eb",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "4d21c849-68cb-44f0-9cda-e91cf333c319",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e9cvixcz",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#061F1A",
+      "lineColor": "#061F1A",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lwval87e",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        520,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#0D6B4B",
+      "lineColor": "#0D6B4B",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/tsvu9kni",
+      "id": "3",
+      "bbox": [
+        72,
+        78,
+        136,
+        136
+      ],
+      "alt": "Power TV logo",
+      "contentType": "image/png",
+      "imageFit": "contain",
+      "asset": {
+        "assetId": "199ce246-38eb-4f58-870b-397c40e17f02",
+        "contentType": "image/png",
+        "byteLength": 32933
+      }
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3itgfmlk",
+      "id": "4",
+      "bbox": [
+        240,
+        105,
+        850,
+        80
+      ],
+      "geometry": "rect",
+      "text": "Subscribe. Follow. Share.",
+      "textPreview": "Subscribe. Follow. Share.",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Subscribe. Follow. Share."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Subscribe. Follow. Share.",
+          "resolvedTextStyle": {
+            "fontSize": 58,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Subscribe. Follow. Share.",
+              "fontSize": 58,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ex0nuxc3",
+      "id": "5",
+      "bbox": [
+        75,
+        272,
+        760,
+        128
+      ],
+      "geometry": "rect",
+      "text": "Help Power TV become a daily Muslim news voice\nserving Canada, Bangladesh, Palestine,\nand the wider Ummah.",
+      "textPreview": "Help Power TV become a daily Muslim news voice | serving Canada, Bangladesh, Palestine, | and the wider Ummah.",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "color": "#F7F8F2",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Help Power TV become a daily Muslim news voice"
+          },
+          {
+            "index": 2,
+            "text": "serving Canada, Bangladesh, Palestine,"
+          },
+          {
+            "index": 3,
+            "text": "and the wider Ummah."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Help Power TV become a daily Muslim news voice",
+          "resolvedTextStyle": {
+            "fontSize": 34,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Help Power TV become a daily Muslim news voice",
+              "fontSize": 34,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "serving Canada, Bangladesh, Palestine,",
+          "resolvedTextStyle": {
+            "fontSize": 34,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "serving Canada, Bangladesh, Palestine,",
+              "fontSize": 34,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "and the wider Ummah.",
+          "resolvedTextStyle": {
+            "fontSize": 34,
+            "color": "#F7F8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "and the wider Ummah.",
+              "fontSize": 34,
+              "color": "#F7F8F2",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/4vmtwra5",
+      "id": "6",
+      "bbox": [
+        890,
+        245,
+        255,
+        255
+      ],
+      "alt": "Power TV subscribe QR code",
+      "contentType": "image/png",
+      "imageFit": "contain",
+      "asset": {
+        "assetId": "c4ffc1bc-a476-4f48-a9c7-ab03255908c6",
+        "contentType": "image/png",
+        "byteLength": 5349
+      }
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w3m94fu1",
+      "id": "7",
+      "bbox": [
+        890,
+        520,
+        255,
+        46
+      ],
+      "geometry": "rect",
+      "text": "Scan now",
+      "textPreview": "Scan now",
+      "resolvedFontSize": 36,
+      "resolvedTextStyle": {
+        "fontSize": 36,
+        "typeface": "+mn-lt",
+        "color": "#D8A82F",
+        "bold": true,
+        "alignment": "center",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Scan now"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Scan now",
+          "resolvedTextStyle": {
+            "fontSize": 36,
+            "color": "#D8A82F",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Scan now",
+              "fontSize": 36,
+              "color": "#D8A82F",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3ex0nuxc",
+      "id": "8",
+      "bbox": [
+        0,
+        660,
+        1280,
+        60
+      ],
+      "geometry": "rect",
+      "fillColor": "#E63946",
+      "lineColor": "#E63946",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/at47y1kr",
+      "id": "9",
+      "bbox": [
+        72,
+        675,
+        760,
+        26
+      ],
+      "geometry": "rect",
+      "text": "Power TV | News With Purpose | Launch today",
+      "textPreview": "Power TV | News With Purpose | Launch today",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Power TV | News With Purpose | Launch today"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Power TV | News With Purpose | Launch today",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Power TV | News With Purpose | Launch today",
+              "fontSize": 18,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

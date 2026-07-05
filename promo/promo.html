@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power TV 30 Second Promo</title>
+  <style>
+    :root {
+      --green: #0d6b4b;
+      --deep: #061f1a;
+      --gold: #d8a82f;
+      --red: #e63946;
+      --paper: #f6f8f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #101820;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--paper);
+    }
+
+    .stage {
+      position: relative;
+      width: min(100vw, calc(100vh * 16 / 9));
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, rgba(6,31,26,0.98), rgba(13,107,75,0.92)),
+        linear-gradient(45deg, rgba(216,168,47,0.18), transparent);
+    }
+
+    .logo {
+      position: absolute;
+      left: 72px;
+      top: 58px;
+      width: 118px;
+      height: 118px;
+      border-radius: 24px;
+      background: white;
+      padding: 7px;
+      z-index: 8;
+    }
+
+    .qr {
+      position: absolute;
+      right: 70px;
+      bottom: 60px;
+      width: 178px;
+      height: 178px;
+      background: white;
+      border: 10px solid white;
+      z-index: 8;
+    }
+
+    .scan {
+      position: absolute;
+      right: 70px;
+      bottom: 250px;
+      font-weight: 900;
+      font-size: 28px;
+      color: var(--gold);
+      z-index: 8;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      align-content: center;
+      padding: 120px 320px 120px 72px;
+      opacity: 0;
+      animation: show 30s infinite;
+    }
+
+    .slide h1,
+    .slide h2 {
+      margin: 0;
+      max-width: 850px;
+      line-height: 0.95;
+      letter-spacing: 0;
+      font-size: clamp(66px, 7vw, 118px);
+      font-weight: 900;
+    }
+
+    .slide p {
+      margin: 28px 0 0;
+      max-width: 850px;
+      font-size: clamp(28px, 3vw, 48px);
+      line-height: 1.16;
+      font-weight: 700;
+      color: rgba(246,248,242,0.94);
+    }
+
+    .gold {
+      color: var(--gold);
+    }
+
+    .redline {
+      width: 540px;
+      height: 10px;
+      margin-top: 34px;
+      border-radius: 5px;
+      background: var(--red);
+    }
+
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 5s; }
+    .s3 { animation-delay: 10s; }
+    .s4 { animation-delay: 15s; }
+    .s5 { animation-delay: 20s; }
+    .s6 { animation-delay: 25s; }
+
+    @keyframes show {
+      0%, 15% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      18%, 100% {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+    }
+
+    .ticker {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      padding-left: 24px;
+      font-size: 20px;
+      font-weight: 800;
+      color: white;
+      background: var(--red);
+      z-index: 9;
+    }
+  </style>
+</head>
+<body>
+  <main class="stage" aria-label="Power TV launch promo">
+    <img class="logo" src="../assets/logo-power-tv.svg" alt="Power TV logo">
+    <div class="scan">Scan to subscribe</div>
+    <img class="qr" src="../assets/qr-subscribe.png" alt="Power TV QR code">
+
+    <section class="slide s1">
+      <h1>POWER TV</h1>
+      <p class="gold">News With Purpose</p>
+      <div class="redline"></div>
+    </section>
+
+    <section class="slide s2">
+      <h2>Daily Muslim community news</h2>
+      <p>Canada, USA, Bangladesh, Palestine, and the Ummah.</p>
+    </section>
+
+    <section class="slide s3">
+      <h2>Verified stories. Clear updates.</h2>
+      <p>Short videos made for busy families and community members.</p>
+    </section>
+
+    <section class="slide s4">
+      <h2>Palestine Watch. Bangladesh Desk.</h2>
+      <p>Community safety, major events, accidents, and global headlines.</p>
+    </section>
+
+    <section class="slide s5">
+      <h2>Rooted in Islamic values</h2>
+      <p>Truth, justice, dignity, service, and responsible dawah.</p>
+    </section>
+
+    <section class="slide s6">
+      <h2>Subscribe today</h2>
+      <p class="gold">Help launch Muslim media that serves the community.</p>
+    </section>
+
+    <div class="ticker">POWER TV LAUNCHING NOW • SUBSCRIBE • FOLLOW • SHARE • SEND VERIFIED NEWS TIPS</div>
+  </main>
+</body>
+</html>

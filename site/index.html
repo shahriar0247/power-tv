@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power TV | News With Purpose</title>
+  <meta name="description" content="Power TV shares daily Muslim community news from Canada, USA, Bangladesh, Palestine, and the wider Ummah.">
+  <style>
+    :root {
+      --green: #0d6b4b;
+      --deep: #061f1a;
+      --gold: #d8a82f;
+      --red: #e63946;
+      --paper: #f5f7f3;
+      --ink: #10201a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--paper);
+      background: var(--deep);
+      min-height: 100vh;
+    }
+
+    main {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+      background:
+        linear-gradient(135deg, rgba(6,31,26,0.96), rgba(13,107,75,0.90)),
+        radial-gradient(circle at 20% 10%, rgba(216,168,47,0.22), transparent 34%);
+    }
+
+    .shell {
+      width: min(620px, 100%);
+      text-align: center;
+    }
+
+    .logo {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 22px;
+      border-radius: 30px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+      background: white;
+      padding: 8px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(44px, 11vw, 76px);
+      line-height: 0.92;
+      letter-spacing: 0;
+      font-weight: 900;
+    }
+
+    .tagline {
+      margin: 18px auto 16px;
+      color: var(--gold);
+      font-size: clamp(22px, 5vw, 32px);
+      font-weight: 800;
+    }
+
+    .intro {
+      margin: 0 auto 28px;
+      color: rgba(245,247,243,0.9);
+      font-size: 18px;
+      line-height: 1.55;
+      max-width: 560px;
+    }
+
+    .links {
+      display: grid;
+      gap: 12px;
+      margin: 26px 0;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 58px;
+      padding: 16px 20px;
+      border-radius: 8px;
+      color: var(--ink);
+      background: var(--paper);
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: 800;
+      border: 2px solid rgba(255,255,255,0.18);
+    }
+
+    .link.primary {
+      color: white;
+      background: var(--red);
+    }
+
+    .link.secondary {
+      background: var(--gold);
+    }
+
+    .note {
+      margin-top: 24px;
+      color: rgba(245,247,243,0.74);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="shell" aria-label="Power TV subscribe links">
+      <img class="logo" src="../assets/logo-power-tv.svg" alt="Power TV logo">
+      <h1>POWER TV</h1>
+      <p class="tagline">News With Purpose</p>
+      <p class="intro">Daily Muslim community news for Canada, USA, Bangladesh, Palestine, and the wider Ummah.</p>
+
+      <nav class="links" aria-label="Power TV links">
+        <a class="link primary" href="https://www.youtube.com/" target="_blank" rel="noreferrer">Subscribe on YouTube</a>
+        <a class="link secondary" href="https://www.facebook.com/" target="_blank" rel="noreferrer">Follow on Facebook</a>
+        <a class="link" href="mailto:shahriar0247@gmail.com?subject=Power%20TV%20News%20Tip">Send a Verified News Tip</a>
+      </nav>
+
+      <p class="note">Replace the YouTube and Facebook links after creating the official pages. Keep this page as the QR destination.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="924" viewBox="0 0 1640 924" role="img" aria-labelledby="title desc">
+  <title id="title">Power TV Facebook Cover</title>
+  <desc id="desc">Facebook cover image for Power TV.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="0.6" stop-color="#0d6b4b"/>
+      <stop offset="1" stop-color="#061f1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1640" height="924" fill="url(#bg)"/>
+  <circle cx="270" cy="462" r="168" fill="none" stroke="#d8a82f" stroke-width="32"/>
+  <circle cx="330" cy="420" r="128" fill="#0d6b4b"/>
+  <path d="M270 318 L315 570 L225 570 Z" fill="#ffffff"/>
+  <circle cx="270" cy="310" r="20" fill="#e63946"/>
+  <text x="510" y="400" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="900" fill="#ffffff">POWER TV</text>
+  <text x="516" y="496" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#d8a82f">News With Purpose</text>
+  <text x="516" y="580" font-family="Arial, Helvetica, sans-serif" font-size="33" fill="#eef7f2">Daily Muslim community news for Canada, USA, Bangladesh, Palestine, and the Ummah.</text>
+  <rect x="516" y="642" width="520" height="5" rx="3" fill="#e63946"/>
+</svg>

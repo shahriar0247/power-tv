@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power TV Display Board</title>
+  <style>
+    :root {
+      --green: #0d6b4b;
+      --deep: #061f1a;
+      --gold: #d8a82f;
+      --red: #e63946;
+      --paper: #f7f8f2;
+      --ink: #101820;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #d9ded6;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+    }
+
+    .poster {
+      width: min(100vw, 900px);
+      min-height: 1200px;
+      margin: 0 auto;
+      padding: 54px 52px 44px;
+      background: var(--paper);
+      display: grid;
+      grid-template-rows: auto auto 1fr auto;
+      gap: 30px;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      color: var(--deep);
+    }
+
+    .logo {
+      width: 132px;
+      height: 132px;
+      border-radius: 26px;
+      box-shadow: 0 12px 34px rgba(0,0,0,0.18);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 82px;
+      line-height: 0.95;
+      letter-spacing: 0;
+      font-weight: 900;
+    }
+
+    .tagline {
+      margin: 8px 0 0;
+      color: var(--green);
+      font-size: 33px;
+      font-weight: 900;
+    }
+
+    .hero {
+      padding: 34px 0 22px;
+      border-top: 10px solid var(--gold);
+      border-bottom: 10px solid var(--red);
+    }
+
+    .hero p {
+      margin: 0;
+      font-size: 43px;
+      line-height: 1.13;
+      font-weight: 900;
+      color: var(--deep);
+    }
+
+    .qr-wrap {
+      display: grid;
+      place-items: center;
+      text-align: center;
+    }
+
+    .qr {
+      width: 470px;
+      height: 470px;
+      border: 18px solid white;
+      box-shadow: 0 16px 38px rgba(0,0,0,0.15);
+    }
+
+    .scan {
+      margin-top: 24px;
+      font-size: 52px;
+      line-height: 1;
+      font-weight: 900;
+      color: var(--red);
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      font-size: 23px;
+      font-weight: 800;
+      color: var(--deep);
+    }
+
+    .details div {
+      border: 3px solid rgba(13,107,75,0.22);
+      padding: 18px;
+      min-height: 88px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border-radius: 8px;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .poster {
+        width: 100%;
+        min-height: 100vh;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <section class="top">
+      <img class="logo" src="../assets/logo-power-tv.svg" alt="Power TV logo">
+      <div>
+        <h1>POWER TV</h1>
+        <p class="tagline">News With Purpose</p>
+      </div>
+    </section>
+
+    <section class="hero">
+      <p>Daily Muslim community news for Canada, USA, Bangladesh, Palestine, and the Ummah.</p>
+    </section>
+
+    <section class="qr-wrap">
+      <img class="qr" src="../assets/qr-subscribe.png" alt="Power TV QR code">
+      <div class="scan">SCAN TO SUBSCRIBE</div>
+    </section>
+
+    <section class="details">
+      <div>YouTube Shorts</div>
+      <div>Facebook Reels</div>
+      <div>Verified News Tips</div>
+      <div>Community Updates</div>
+    </section>
+  </main>
+</body>
+</html>

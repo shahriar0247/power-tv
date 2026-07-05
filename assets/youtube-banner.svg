@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440" role="img" aria-labelledby="title desc">
+  <title id="title">Power TV YouTube Banner</title>
+  <desc id="desc">YouTube banner for Power TV with slogan and coverage areas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061f1a"/>
+      <stop offset="0.48" stop-color="#0d6b4b"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+    <pattern id="grid" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M96 0H0V96" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.055"/>
+    </pattern>
+  </defs>
+  <rect width="2560" height="1440" fill="url(#bg)"/>
+  <rect width="2560" height="1440" fill="url(#grid)"/>
+  <circle cx="410" cy="720" r="248" fill="none" stroke="#d8a82f" stroke-width="44"/>
+  <circle cx="500" cy="660" r="190" fill="#0a4e39"/>
+  <path d="M410 510 L474 870 L346 870 Z" fill="#ffffff"/>
+  <rect x="382" y="870" width="56" height="112" rx="18" fill="#ffffff"/>
+  <path d="M300 650 C240 700 212 772 218 850" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round"/>
+  <path d="M520 650 C580 700 608 772 602 850" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="410" cy="500" r="28" fill="#e63946"/>
+  <text x="770" y="605" font-family="Arial, Helvetica, sans-serif" font-size="156" font-weight="900" fill="#ffffff">POWER TV</text>
+  <text x="777" y="720" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#d8a82f">News With Purpose</text>
+  <text x="777" y="820" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="500" fill="#f2f7f4">Canada • USA • Bangladesh • Palestine • The Ummah</text>
+  <rect x="770" y="900" width="850" height="6" rx="3" fill="#e63946"/>
+  <text x="777" y="990" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="600" fill="#ffffff">Daily short news, community safety, and dawah-minded reporting.</text>
+</svg>
