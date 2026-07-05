@@ -10,7 +10,7 @@
 
 ## GitHub Upload
 
-Status: local Git repo exists and already has a launch-kit commit.
+Status: local Git repo exists, branch is main, and remote is set to git@github.com:shahriar0247/power-tv.git.
 
 Still needed:
 
@@ -75,3 +75,4 @@ For each real news item:
 - Ask 3 to 5 people to help share the page.
 - Publish a thank-you post.
 - Start the first 7-day posting schedule.
+
