@@ -7,7 +7,7 @@ from reportlab.graphics.barcode.qrencoder import QRCode, QRErrorCorrectLevel
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 OUTPUTS = ROOT / "outputs"
-SUBSCRIBE_URL = "https://powertvnews.github.io/launch"
+SUBSCRIBE_URL = "https://shahriar0247.github.io/power-tv/"
 
 
 def font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
@@ -145,4 +145,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 

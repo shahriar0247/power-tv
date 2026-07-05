@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/24k7r2",
-    "id": "24k7r2",
+    "aid": "sl/q0rg46",
+    "id": "q0rg46",
     "slide": 8,
-    "layoutId": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
+    "layoutId": "9cfc56cc-5d16-4a8a-8a99-5f1dcab05ca8",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
+    "masterLayoutId": "12ba8e0b-489c-4ffa-b8e2-b73776d29be0",
     "masterLayoutName": "Master",
     "backgroundColor": "#F7F8F2",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "aee61f59-f21c-4e59-93c5-731ee2a69a26",
+      "id": "9cfc56cc-5d16-4a8a-8a99-5f1dcab05ca8",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
+      "parentLayoutId": "12ba8e0b-489c-4ffa-b8e2-b73776d29be0",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "87cdbf9b-55fd-41dc-9c42-069177bdb2d4",
+      "id": "12ba8e0b-489c-4ffa-b8e2-b73776d29be0",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/at47y1kr",
+      "aid": "sh/2x4nap4r",
       "id": "1",
       "bbox": [
         0,
@@ -81,7 +81,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lkjm1cfa",
+      "aid": "sh/donyd0z6",
       "id": "2",
       "bbox": [
         72,
@@ -144,7 +144,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/szqtcj6t",
+      "aid": "sh/k3q5o7qp",
       "id": "3",
       "bbox": [
         72,
@@ -232,7 +232,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/32lszqtc",
+      "aid": "sh/val87ed8",
       "id": "4",
       "bbox": [
         92,
@@ -249,7 +249,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ahoza1gv",
+      "aid": "sh/6psfil0r",
       "id": "5",
       "bbox": [
         116,
@@ -312,7 +312,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l87ed8ba",
+      "aid": "sh/dcbulwva",
       "id": "6",
       "bbox": [
         116,
@@ -395,7 +395,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sneloj2t",
+      "aid": "sh/kre1w7mp",
       "id": "7",
       "bbox": [
         665,
@@ -412,7 +412,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3q5o7qpg",
+      "aid": "sh/v6psfil0",
       "id": "8",
       "bbox": [
         689,
@@ -475,7 +475,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/e9cvixcz",
+      "aid": "sh/2lszqtcj",
       "id": "9",
       "bbox": [
         689,
@@ -581,7 +581,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/87ed8bat",
+      "aid": "sh/szqtcj6t",
       "id": "10",
       "bbox": [
         92,
@@ -598,7 +598,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xs72x4na",
+      "aid": "sh/lkjm1cfa",
       "id": "11",
       "bbox": [
         116,
@@ -661,7 +661,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q1orytsv",
+      "aid": "sh/at47y1kr",
       "id": "12",
       "bbox": [
         116,
@@ -744,7 +744,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fmlkjm1c",
+      "aid": "sh/3ex0nuxc",
       "id": "13",
       "bbox": [
         665,
@@ -761,7 +761,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8z25kb6x",
+      "aid": "sh/sneloj2t",
       "id": "14",
       "bbox": [
         689,
@@ -824,7 +824,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1gvy90je",
+      "aid": "sh/l87ed8ba",
       "id": "15",
       "bbox": [
         689,
@@ -907,7 +907,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qtcj6tov",
+      "aid": "sh/ahoza1gv",
       "id": "16",
       "bbox": [
         0,
@@ -924,7 +924,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/je9cvixc",
+      "aid": "sh/32lszqtc",
       "id": "17",
       "bbox": [
         72,

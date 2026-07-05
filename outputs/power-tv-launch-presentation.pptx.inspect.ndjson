@@ -1,141 +1,141 @@
-{"kind":"deck","id":"pr/lle7p4","name":"Deck"}
-{"kind":"layout","layoutId":"87cdbf9b-55fd-41dc-9c42-069177bdb2d4","name":"Master","type":"master"}
-{"kind":"layout","layoutId":"aee61f59-f21c-4e59-93c5-731ee2a69a26","name":"Title Slide","type":"title"}
-{"kind":"slide","id":"sl/twr0y7","slide":1,"title":"POWER TV","textShapes":4}
-{"kind":"shape","id":"sh/kb6xkf6d","slide":1,"bbox":[0,0,760,720]}
-{"kind":"textbox","id":"sh/2t83itgf","slide":1,"text":"POWER TV","textPreview":"POWER TV","textChars":8,"textLines":1,"bbox":[74,232,700,92]}
-{"kind":"textbox","id":"sh/re1w7mp0","slide":1,"text":"News With Purpose","textPreview":"News With Purpose","textChars":17,"textLines":1,"bbox":[78,336,560,50]}
-{"kind":"textbox","id":"sh/kzupwb2h","slide":1,"text":"A daily Muslim community news channel\nfor Canada, USA, Bangladesh,\nPalestine, and the Ummah.","textPreview":"A daily Muslim community news channel | for Canada, USA, Bangladesh, | Palestine, and the Ummah.","textChars":92,"textLines":3,"bbox":[78,430,620,118]}
-{"kind":"shape","id":"sh/9knih4by","slide":1,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/2p8nqxs7","slide":1,"text":"Launch presentation | July 5, 2026","textPreview":"Launch presentation | July 5, 2026","textChars":34,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"image","id":"im/m94fu18j","slide":1,"name":"","alt":"Power TV presentation visual","bbox":[0,0,1280,720]}
-{"kind":"image","id":"im/4fu18jqh","slide":1,"name":"","alt":"Power TV logo","bbox":[74,70,132,132]}
-{"kind":"notes","id":"nt/twr0y7","slide":1,"text":""}
-{"kind":"slide","id":"sl/spw5us","slide":2,"title":"Muslim communities need","textShapes":4}
-{"kind":"shape","id":"sh/fu18jqh0","slide":2,"bbox":[0,0,1280,720]}
-{"kind":"shape","id":"sh/x0nuxc3y","slide":2,"bbox":[640,0,180,720]}
-{"kind":"textbox","id":"sh/fil0rqd4","slide":2,"text":"Muslim communities need\na steady news voice","textPreview":"Muslim communities need | a steady news voice","textChars":43,"textLines":2,"bbox":[72,178,600,148]}
-{"kind":"shape","id":"sh/83itgfml","slide":2,"bbox":[72,350,250,7]}
-{"kind":"textbox","id":"sh/xobm58z2","slide":2,"text":"Fast news travels every day.\nOur families need updates that are\nverified, useful, and spoken with dignity.","textPreview":"Fast news travels every day. | Our families need updates that are | verified, useful, and spoken with dignity.","textChars":106,"textLines":3,"bbox":[72,386,575,132]}
-{"kind":"textbox","id":"sh/mtwra5gb","slide":2,"text":"Power TV brings local safety, Palestine,\nBangladesh, and Ummah stories into\none trusted short-form channel.","textPreview":"Power TV brings local safety, Palestine, | Bangladesh, and Ummah stories into | one trusted short-form channel.","textChars":107,"textLines":3,"bbox":[72,528,600,94]}
-{"kind":"shape","id":"sh/fepkzupw","slide":2,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/7adsji5s","slide":2,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"image","id":"im/p8nqxs72","slide":2,"name":"","alt":"Power TV presentation visual","bbox":[705,0,575,720]}
-{"kind":"image","id":"im/7ed8bat4","slide":2,"name":"","alt":"Power TV logo","bbox":[72,56,90,90]}
-{"kind":"notes","id":"nt/spw5us","slide":2,"text":""}
-{"kind":"slide","id":"sl/omobsk","slide":3,"title":"The need is real, and awareness matters","textShapes":11}
-{"kind":"shape","id":"sh/b6xkf6dc","slide":3,"bbox":[0,0,1280,720]}
-{"kind":"textbox","id":"sh/0rqd4vmt","slide":3,"text":"The need is real, and awareness matters","textPreview":"The need is real, and awareness matters","textChars":39,"textLines":1,"bbox":[72,58,1060,72]}
-{"kind":"textbox","id":"sh/tcj6tova","slide":3,"text":"Recent official and civil-rights reporting\nshows why Muslim communities need\ncareful, calm, source-based coverage.","textPreview":"Recent official and civil-rights reporting | shows why Muslim communities need | careful, calm, source-based coverage.","textChars":114,"textLines":3,"bbox":[72,142,1020,92]}
-{"kind":"shape","id":"sh/idonyd0z","slide":3,"bbox":[72,235,340,220]}
-{"kind":"textbox","id":"sh/byhgn29g","slide":3,"text":"+94%","textPreview":"+94%","textChars":4,"textLines":1,"bbox":[98,259,288,62]}
-{"kind":"textbox","id":"sh/0je9cvix","slide":3,"text":"Canada: police-reported hate crimes\ntargeting Muslim populations\nrose to 211 in 2023.","textPreview":"Canada: police-reported hate crimes | targeting Muslim populations | rose to 211 in 2023.","textChars":85,"textLines":3,"bbox":[98,329,288,110]}
-{"kind":"shape","id":"sh/t47y1kre","slide":3,"bbox":[470,235,340,220]}
-{"kind":"textbox","id":"sh/i9s36hcr","slide":3,"text":"3,866","textPreview":"3,866","textChars":5,"textLines":1,"bbox":[496,259,288,62]}
-{"kind":"textbox","id":"sh/bulwval8","slide":3,"text":"England and Wales: religious hate crimes\ntargeted against Muslims in the year\nending March 2024.","textPreview":"England and Wales: religious hate crimes | targeted against Muslims in the year | ending March 2024.","textChars":96,"textLines":3,"bbox":[496,329,288,110]}
-{"kind":"shape","id":"sh/j6tovaho","slide":3,"bbox":[868,235,340,220]}
-{"kind":"textbox","id":"sh/ulwval87","slide":3,"text":"8,658","textPreview":"8,658","textChars":5,"textLines":1,"bbox":[894,259,288,62]}
-{"kind":"textbox","id":"sh/1cfa9w3m","slide":3,"text":"United States: CAIR said it received\na record number of complaints\nin 2024.","textPreview":"United States: CAIR said it received | a record number of complaints | in 2024.","textChars":75,"textLines":3,"bbox":[894,329,288,110]}
-{"kind":"textbox","id":"sh/crmhk3q5","slide":3,"text":"Power TV’s response is not panic.\nIt is awareness, verification, and community service.","textPreview":"Power TV’s response is not panic. | It is awareness, verification, and community service.","textChars":87,"textLines":2,"bbox":[120,486,1040,76]}
-{"kind":"textbox","id":"sh/ji5snelo","slide":3,"text":"Sources: Statistics Canada, UK Home Office,\nAssociated Press reporting citing CAIR complaint data.","textPreview":"Sources: Statistics Canada, UK Home Office, | Associated Press reporting citing CAIR complaint data.","textChars":98,"textLines":2,"bbox":[72,610,1120,46]}
-{"kind":"shape","id":"sh/uxc3ylc7","slide":3,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/1kre1w7m","slide":3,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"notes","id":"nt/omobsk","slide":3,"text":""}
-{"kind":"slide","id":"sl/tdxiex","slide":4,"title":"We turn attention into useful coverage","textShapes":5}
-{"kind":"shape","id":"sh/re1w7mp0","slide":4,"bbox":[0,0,1280,720]}
-{"kind":"textbox","id":"sh/9w3m94fu","slide":4,"text":"We turn attention into useful coverage","textPreview":"We turn attention into useful coverage","textChars":38,"textLines":1,"bbox":[72,160,870,72]}
-{"kind":"textbox","id":"sh/kb6xkf6d","slide":4,"text":"Every story should answer three questions for viewers:","textPreview":"Every story should answer three questions for viewers:","textChars":54,"textLines":1,"bbox":[72,265,720,42]}
-{"kind":"textbox","id":"sh/rqd4vmtw","slide":4,"text":"What happened?\nWhy does it matter?\nWhat should our community know or do?","textPreview":"What happened? | Why does it matter? | What should our community know or do?","textChars":72,"textLines":3,"bbox":[102,335,760,150]}
-{"kind":"textbox","id":"sh/25kb6xkf","slide":4,"text":"That is how news becomes service.","textPreview":"That is how news becomes service.","textChars":33,"textLines":1,"bbox":[72,535,720,42]}
-{"kind":"shape","id":"sh/94fu18jq","slide":4,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/kjm1cfa9","slide":4,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"image","id":"im/psfil0rq","slide":4,"name":"","alt":"Power TV presentation visual","bbox":[0,0,1280,720]}
-{"kind":"image","id":"im/7mp0bi9s","slide":4,"name":"","alt":"Power TV logo","bbox":[72,54,86,86]}
-{"kind":"notes","id":"nt/tdxiex","slide":4,"text":""}
-{"kind":"slide","id":"sl/ob6f0f","slide":5,"title":"What Power TV will cover","textShapes":15}
-{"kind":"shape","id":"sh/vixczed8","slide":5,"bbox":[0,0,1280,720]}
-{"kind":"textbox","id":"sh/k3q5o7qp","slide":5,"text":"What Power TV will cover","textPreview":"What Power TV will cover","textChars":24,"textLines":1,"bbox":[72,58,940,72]}
-{"kind":"textbox","id":"sh/donyd0z6","slide":5,"text":"A focused daily mix\nfor Muslim viewers","textPreview":"A focused daily mix | for Muslim viewers","textChars":38,"textLines":2,"bbox":[72,130,740,62]}
-{"kind":"shape","id":"sh/6psfil0r","slide":5,"bbox":[72,210,350,165]}
-{"kind":"textbox","id":"sh/val87ed8","slide":5,"text":"Community Safety","textPreview":"Community Safety","textChars":16,"textLines":1,"bbox":[94,230,306,34]}
-{"kind":"textbox","id":"sh/kre1w7mp","slide":5,"text":"Mosque safety, hate-crime awareness,\naccidents, weather, scams,\nand public alerts.","textPreview":"Mosque safety, hate-crime awareness, | accidents, weather, scams, | and public alerts.","textChars":82,"textLines":3,"bbox":[94,276,306,84]}
-{"kind":"shape","id":"sh/dcbulwva","slide":5,"bbox":[465,210,350,165]}
-{"kind":"textbox","id":"sh/2lszqtcj","slide":5,"text":"Palestine Watch","textPreview":"Palestine Watch","textChars":15,"textLines":1,"bbox":[487,230,306,34]}
-{"kind":"textbox","id":"sh/v6psfil0","slide":5,"text":"Humanitarian updates, advocacy, relief,\npublic statements, and verified\ndevelopments.","textPreview":"Humanitarian updates, advocacy, relief, | public statements, and verified | developments.","textChars":85,"textLines":3,"bbox":[487,276,306,84]}
-{"kind":"shape","id":"sh/bq1oryts","slide":5,"bbox":[858,210,350,165]}
-{"kind":"textbox","id":"sh/m58z25kb","slide":5,"text":"Bangladesh Desk","textPreview":"Bangladesh Desk","textChars":15,"textLines":1,"bbox":[880,230,306,34]}
-{"kind":"textbox","id":"sh/twra5gbq","slide":5,"text":"Politics, economy, diaspora issues,\ndisasters, student news,\nand community concerns.","textPreview":"Politics, economy, diaspora issues, | disasters, student news, | and community concerns.","textChars":84,"textLines":3,"bbox":[880,276,306,84]}
-{"kind":"shape","id":"sh/4byhgn29","slide":5,"bbox":[72,410,350,165]}
-{"kind":"textbox","id":"sh/b2hwfyxo","slide":5,"text":"Canada, USA, UK","textPreview":"Canada, USA, UK","textChars":15,"textLines":1,"bbox":[94,430,306,34]}
-{"kind":"textbox","id":"sh/mhk3q5o7","slide":5,"text":"Diaspora news that affects Muslim\nfamilies, students, workers,\nand local communities.","textPreview":"Diaspora news that affects Muslim | families, students, workers, | and local communities.","textChars":85,"textLines":3,"bbox":[94,476,306,84]}
-{"kind":"shape","id":"sh/t83itgfm","slide":5,"bbox":[465,410,350,165]}
-{"kind":"textbox","id":"sh/4nap4r65","slide":5,"text":"Major World Stories","textPreview":"Major World Stories","textChars":19,"textLines":1,"bbox":[487,430,306,34]}
-{"kind":"textbox","id":"sh/bat47y1k","slide":5,"text":"Wars, major accidents, elections,\npublic safety, and global events\nexplained clearly.","textPreview":"Wars, major accidents, elections, | public safety, and global events | explained clearly.","textChars":85,"textLines":3,"bbox":[487,476,306,84]}
-{"kind":"shape","id":"sh/mp0bi9s3","slide":5,"bbox":[858,410,350,165]}
-{"kind":"textbox","id":"sh/uxc3ylc7","slide":5,"text":"Dawah Reflection","textPreview":"Dawah Reflection","textChars":16,"textLines":1,"bbox":[880,430,306,34]}
-{"kind":"textbox","id":"sh/ji5snelo","slide":5,"text":"Short reminders about justice, truth,\ncharity, unity, patience,\nand service.","textPreview":"Short reminders about justice, truth, | charity, unity, patience, | and service.","textChars":76,"textLines":3,"bbox":[880,476,306,84]}
-{"kind":"shape","id":"sh/c3ylc7u5","slide":5,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/1kre1w7m","slide":5,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"notes","id":"nt/ob6f0f","slide":5,"text":""}
-{"kind":"slide","id":"sl/43tod0","slide":6,"title":"Short videos can carry serious news","textShapes":3}
-{"kind":"shape","id":"sh/h0fepkzu","slide":6,"bbox":[650,0,630,720]}
-{"kind":"textbox","id":"sh/z61032ls","slide":6,"text":"Short videos can carry serious news","textPreview":"Short videos can carry serious news","textChars":35,"textLines":1,"bbox":[705,90,500,130]}
-{"kind":"shape","id":"sh/al87ed8b","slide":6,"bbox":[705,244,210,7]}
-{"kind":"textbox","id":"sh/hcrmhk3q","slide":6,"text":"20 to 40 seconds\nClear headline\nDate and location\nSource on screen\nWhy it matters\nSubscribe and share","textPreview":"20 to 40 seconds | Clear headline | Date and location | Source on screen | Why it matters | Subscribe and share","textChars":101,"textLines":6,"bbox":[705,292,505,260]}
-{"kind":"shape","id":"sh/orytsvu9","slide":6,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/zed8v6ps","slide":6,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"image","id":"im/fil0rqd4","slide":6,"name":"","alt":"Power TV presentation visual","bbox":[0,0,1280,720]}
-{"kind":"image","id":"im/xobm58z2","slide":6,"name":"","alt":"Power TV logo","bbox":[72,54,82,82]}
-{"kind":"notes","id":"nt/43tod0","slide":6,"text":""}
-{"kind":"slide","id":"sl/9wewbd","slide":7,"title":"Our editorial promise","textShapes":4}
-{"kind":"shape","id":"sh/4fu18jqh","slide":7,"bbox":[0,0,1280,720]}
-{"kind":"textbox","id":"sh/m94fu18j","slide":7,"text":"Our editorial promise","textPreview":"Our editorial promise","textChars":21,"textLines":1,"bbox":[72,160,900,68]}
-{"kind":"textbox","id":"sh/xobm58z2","slide":7,"text":"Truth is part of our deen.\nSo our news must be careful before it is powerful.","textPreview":"Truth is part of our deen. | So our news must be careful before it is powerful.","textChars":77,"textLines":2,"bbox":[72,248,960,56]}
-{"kind":"textbox","id":"sh/83itgfml","slide":7,"text":"Verify before posting\nName sources clearly\nRespect victims and families\nAvoid racist or inflammatory language\nCorrect mistakes quickly\nServe the community, not ego","textPreview":"Verify before posting | Name sources clearly | Respect victims and families | Avoid racist or inflammatory language | Correct mistakes qu...","textChars":163,"textLines":6,"bbox":[96,350,920,205]}
-{"kind":"shape","id":"sh/fil0rqd4","slide":7,"bbox":[1015,130,8,420]}
-{"kind":"shape","id":"sh/qxs72x4n","slide":7,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/xkf6dcbu","slide":7,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"image","id":"im/m58z25kb","slide":7,"name":"","alt":"Power TV logo","bbox":[72,58,92,92]}
-{"kind":"notes","id":"nt/9wewbd","slide":7,"text":""}
-{"kind":"slide","id":"sl/24k7r2","slide":8,"title":"Power TV can create real community impact","textShapes":11}
-{"kind":"shape","id":"sh/at47y1kr","slide":8,"bbox":[0,0,1280,720]}
-{"kind":"textbox","id":"sh/lkjm1cfa","slide":8,"text":"Power TV can create real community impact","textPreview":"Power TV can create real community impact","textChars":41,"textLines":1,"bbox":[72,58,1040,72]}
-{"kind":"textbox","id":"sh/szqtcj6t","slide":8,"text":"When people subscribe and share,\neach short video can help more families stay informed.","textPreview":"When people subscribe and share, | each short video can help more families stay informed.","textChars":87,"textLines":2,"bbox":[72,144,1030,54]}
-{"kind":"shape","id":"sh/32lszqtc","slide":8,"bbox":[92,248,500,135]}
-{"kind":"textbox","id":"sh/ahoza1gv","slide":8,"text":"Awareness","textPreview":"Awareness","textChars":9,"textLines":1,"bbox":[116,268,440,32]}
-{"kind":"textbox","id":"sh/l87ed8ba","slide":8,"text":"More people learn about local safety,\nrights, events, and urgent updates.","textPreview":"More people learn about local safety, | rights, events, and urgent updates.","textChars":73,"textLines":2,"bbox":[116,310,440,68]}
-{"kind":"shape","id":"sh/sneloj2t","slide":8,"bbox":[665,248,500,135]}
-{"kind":"textbox","id":"sh/3q5o7qpg","slide":8,"text":"Unity","textPreview":"Unity","textChars":5,"textLines":1,"bbox":[689,268,440,32]}
-{"kind":"textbox","id":"sh/e9cvixcz","slide":8,"text":"Canada, USA, Bangladesh, Palestine,\nand Ummah stories live under one\nMuslim media voice.","textPreview":"Canada, USA, Bangladesh, Palestine, | and Ummah stories live under one | Muslim media voice.","textChars":88,"textLines":3,"bbox":[689,310,440,68]}
-{"kind":"shape","id":"sh/87ed8bat","slide":8,"bbox":[92,430,500,135]}
-{"kind":"textbox","id":"sh/xs72x4na","slide":8,"text":"Representation","textPreview":"Representation","textChars":14,"textLines":1,"bbox":[116,450,440,32]}
-{"kind":"textbox","id":"sh/q1orytsv","slide":8,"text":"Muslim concerns are covered with dignity\ninstead of being reduced to stereotypes.","textPreview":"Muslim concerns are covered with dignity | instead of being reduced to stereotypes.","textChars":81,"textLines":2,"bbox":[116,492,440,68]}
-{"kind":"shape","id":"sh/fmlkjm1c","slide":8,"bbox":[665,430,500,135]}
-{"kind":"textbox","id":"sh/8z25kb6x","slide":8,"text":"Action","textPreview":"Action","textChars":6,"textLines":1,"bbox":[689,450,440,32]}
-{"kind":"textbox","id":"sh/1gvy90je","slide":8,"text":"Viewers can donate, attend, report, share,\nmake dua, and send verified tips.","textPreview":"Viewers can donate, attend, report, share, | make dua, and send verified tips.","textChars":76,"textLines":2,"bbox":[689,492,440,68]}
-{"kind":"shape","id":"sh/qtcj6tov","slide":8,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/je9cvixc","slide":8,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"notes","id":"nt/24k7r2","slide":8,"text":""}
-{"kind":"slide","id":"sl/3lsvmj","slide":9,"title":"We need your support from day one","textShapes":5}
-{"kind":"shape","id":"sh/p4r65wju","slide":9,"bbox":[0,0,1280,720]}
-{"kind":"textbox","id":"sh/7y1kre1w","slide":9,"text":"We need your support from day one","textPreview":"We need your support from day one","textChars":33,"textLines":1,"bbox":[72,158,890,72]}
-{"kind":"textbox","id":"sh/0bi9s36h","slide":9,"text":"A Muslim news channel grows when the community\ntreats it like a shared responsibility.","textPreview":"A Muslim news channel grows when the community | treats it like a shared responsibility.","textChars":86,"textLines":2,"bbox":[72,250,880,68]}
-{"kind":"textbox","id":"sh/pwb2hwfy","slide":9,"text":"Subscribe\nFollow on Facebook and YouTube\nShare the first videos\nSend verified local news tips\nSupport truthful Muslim media","textPreview":"Subscribe | Follow on Facebook and YouTube | Share the first videos | Send verified local news tips | Support truthful Muslim media","textChars":123,"textLines":5,"bbox":[102,366,780,180]}
-{"kind":"textbox","id":"sh/7qpg3ex0","slide":9,"text":"Scan to subscribe","textPreview":"Scan to subscribe","textChars":17,"textLines":1,"bbox":[890,500,310,44]}
-{"kind":"shape","id":"sh/0z61032l","slide":9,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/pkzupwb2","slide":9,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"image","id":"im/vmtwra5g","slide":9,"name":"","alt":"Power TV logo","bbox":[72,58,92,92]}
-{"kind":"image","id":"im/vy90je9c","slide":9,"name":"","alt":"Power TV subscribe QR code","bbox":[930,245,230,230]}
-{"kind":"notes","id":"nt/3lsvmj","slide":9,"text":""}
-{"kind":"slide","id":"sl/tg9uge","slide":10,"title":"Power TV","textShapes":5}
-{"kind":"shape","id":"sh/o7qpg3ex","slide":10,"bbox":[0,0,1280,720]}
-{"kind":"textbox","id":"sh/6dcbulwv","slide":10,"text":"Power TV","textPreview":"Power TV","textChars":8,"textLines":1,"bbox":[240,90,620,72]}
-{"kind":"textbox","id":"sh/vy90je9c","slide":10,"text":"News With Purpose","textPreview":"News With Purpose","textChars":17,"textLines":1,"bbox":[245,168,520,44]}
-{"kind":"textbox","id":"sh/oj2t83it","slide":10,"text":"Scan now. Subscribe today.\nHelp this become a daily voice for the Ummah.","textPreview":"Scan now. Subscribe today. | Help this become a daily voice for the Ummah.","textChars":72,"textLines":2,"bbox":[76,310,750,120]}
-{"kind":"textbox","id":"sh/6hcrmhk3","slide":10,"text":"Subscribe | Follow | Share","textPreview":"Subscribe | Follow | Share","textChars":26,"textLines":1,"bbox":[76,515,720,46]}
-{"kind":"shape","id":"sh/z25kb6xk","slide":10,"bbox":[0,664,1280,56]}
-{"kind":"textbox","id":"sh/vy90je9c","slide":10,"text":"POWER TV | Truth. Community. Ummah.","textPreview":"POWER TV | Truth. Community. Ummah.","textChars":35,"textLines":1,"bbox":[72,681,760,24]}
-{"kind":"image","id":"im/yxobm58z","slide":10,"name":"","alt":"Power TV presentation visual","bbox":[0,0,1280,720]}
-{"kind":"image","id":"im/g3ex0nux","slide":10,"name":"","alt":"Power TV logo","bbox":[76,76,126,126]}
-{"kind":"image","id":"im/gr2p8nqx","slide":10,"name":"","alt":"Power TV subscribe QR code","bbox":[890,230,270,270]}
-{"kind":"notes","id":"nt/tg9uge","slide":10,"text":""}
+{"kind":"deck","id":"pr/5g2v10","name":"Deck"}
+{"kind":"layout","layoutId":"12ba8e0b-489c-4ffa-b8e2-b73776d29be0","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"9cfc56cc-5d16-4a8a-8a99-5f1dcab05ca8","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/f5n990","slide":1,"title":"POWER TV","textShapes":4}
+{"kind":"shape","id":"sh/2x4nap4r","slide":1,"bbox":[0,0,760,720]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":1,"text":"POWER TV","textPreview":"POWER TV","textChars":8,"textLines":1,"bbox":[74,232,700,92]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":1,"text":"News With Purpose","textPreview":"News With Purpose","textChars":17,"textLines":1,"bbox":[78,336,560,50]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":1,"text":"A daily Muslim community news channel\nfor Canada, USA, Bangladesh,\nPalestine, and the Ummah.","textPreview":"A daily Muslim community news channel | for Canada, USA, Bangladesh, | Palestine, and the Ummah.","textChars":92,"textLines":3,"bbox":[78,430,620,118]}
+{"kind":"shape","id":"sh/val87ed8","slide":1,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/knih4byh","slide":1,"text":"Launch presentation | July 5, 2026","textPreview":"Launch presentation | July 5, 2026","textChars":34,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"image","id":"im/svu9knih","slide":1,"name":"","alt":"Power TV presentation visual","bbox":[0,0,1280,720]}
+{"kind":"image","id":"im/ap4r65wj","slide":1,"name":"","alt":"Power TV logo","bbox":[74,70,132,132]}
+{"kind":"notes","id":"nt/f5n990","slide":1,"text":""}
+{"kind":"slide","id":"sl/maah8f","slide":2,"title":"Muslim communities need","textShapes":4}
+{"kind":"shape","id":"sh/twra5gbq","slide":2,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/bq1oryts","slide":2,"bbox":[640,0,180,720]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":2,"text":"Muslim communities need\na steady news voice","textPreview":"Muslim communities need | a steady news voice","textChars":43,"textLines":2,"bbox":[72,178,600,148]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":2,"bbox":[72,350,250,7]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":2,"text":"Fast news travels every day.\nOur families need updates that are\nverified, useful, and spoken with dignity.","textPreview":"Fast news travels every day. | Our families need updates that are | verified, useful, and spoken with dignity.","textChars":106,"textLines":3,"bbox":[72,386,575,132]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":2,"text":"Power TV brings local safety, Palestine,\nBangladesh, and Ummah stories into\none trusted short-form channel.","textPreview":"Power TV brings local safety, Palestine, | Bangladesh, and Ummah stories into | one trusted short-form channel.","textChars":107,"textLines":3,"bbox":[72,528,600,94]}
+{"kind":"shape","id":"sh/tgfmlkjm","slide":2,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":2,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"image","id":"im/fyxobm58","slide":2,"name":"","alt":"Power TV presentation visual","bbox":[705,0,575,720]}
+{"kind":"image","id":"im/xczed8v6","slide":2,"name":"","alt":"Power TV logo","bbox":[72,56,90,90]}
+{"kind":"notes","id":"nt/maah8f","slide":2,"text":""}
+{"kind":"slide","id":"sl/3soesa","slide":3,"title":"The need is real, and awareness matters","textShapes":11}
+{"kind":"shape","id":"sh/kf6dcbul","slide":3,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":3,"text":"The need is real, and awareness matters","textPreview":"The need is real, and awareness matters","textChars":39,"textLines":1,"bbox":[72,58,1060,72]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":3,"text":"Recent official and civil-rights reporting\nshows why Muslim communities need\ncareful, calm, source-based coverage.","textPreview":"Recent official and civil-rights reporting | shows why Muslim communities need | careful, calm, source-based coverage.","textChars":114,"textLines":3,"bbox":[72,142,1020,92]}
+{"kind":"shape","id":"sh/d8bat47y","slide":3,"bbox":[72,235,340,220]}
+{"kind":"textbox","id":"sh/knih4byh","slide":3,"text":"+94%","textPreview":"+94%","textChars":4,"textLines":1,"bbox":[98,259,288,62]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":3,"text":"Canada: police-reported hate crimes\ntargeting Muslim populations\nrose to 211 in 2023.","textPreview":"Canada: police-reported hate crimes | targeting Muslim populations | rose to 211 in 2023.","textChars":85,"textLines":3,"bbox":[98,329,288,110]}
+{"kind":"shape","id":"sh/2lszqtcj","slide":3,"bbox":[470,235,340,220]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":3,"text":"3,866","textPreview":"3,866","textChars":5,"textLines":1,"bbox":[496,259,288,62]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":3,"text":"England and Wales: religious hate crimes\ntargeted against Muslims in the year\nending March 2024.","textPreview":"England and Wales: religious hate crimes | targeted against Muslims in the year | ending March 2024.","textChars":96,"textLines":3,"bbox":[496,329,288,110]}
+{"kind":"shape","id":"sh/6psfil0r","slide":3,"bbox":[868,235,340,220]}
+{"kind":"textbox","id":"sh/val87ed8","slide":3,"text":"8,658","textPreview":"8,658","textChars":5,"textLines":1,"bbox":[894,259,288,62]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":3,"text":"United States: CAIR said it received\na record number of complaints\nin 2024.","textPreview":"United States: CAIR said it received | a record number of complaints | in 2024.","textChars":75,"textLines":3,"bbox":[894,329,288,110]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":3,"text":"Power TV’s response is not panic.\nIt is awareness, verification, and community service.","textPreview":"Power TV’s response is not panic. | It is awareness, verification, and community service.","textChars":87,"textLines":2,"bbox":[120,486,1040,76]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":3,"text":"Sources: Statistics Canada, UK Home Office,\nAssociated Press reporting citing CAIR complaint data.","textPreview":"Sources: Statistics Canada, UK Home Office, | Associated Press reporting citing CAIR complaint data.","textChars":98,"textLines":2,"bbox":[72,610,1120,46]}
+{"kind":"shape","id":"sh/vixczed8","slide":3,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":3,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"notes","id":"nt/3soesa","slide":3,"text":""}
+{"kind":"slide","id":"sl/g4iby0","slide":4,"title":"We turn attention into useful coverage","textShapes":5}
+{"kind":"shape","id":"sh/m58z25kb","slide":4,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":4,"text":"We turn attention into useful coverage","textPreview":"We turn attention into useful coverage","textChars":38,"textLines":1,"bbox":[72,160,870,72]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":4,"text":"Every story should answer three questions for viewers:","textPreview":"Every story should answer three questions for viewers:","textChars":54,"textLines":1,"bbox":[72,265,720,42]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":4,"text":"What happened?\nWhy does it matter?\nWhat should our community know or do?","textPreview":"What happened? | Why does it matter? | What should our community know or do?","textChars":72,"textLines":3,"bbox":[102,335,760,150]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":4,"text":"That is how news becomes service.","textPreview":"That is how news becomes service.","textChars":33,"textLines":1,"bbox":[72,535,720,42]}
+{"kind":"shape","id":"sh/4vmtwra5","slide":4,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":4,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"image","id":"im/onyd0z61","slide":4,"name":"","alt":"Power TV presentation visual","bbox":[0,0,1280,720]}
+{"kind":"image","id":"im/6hcrmhk3","slide":4,"name":"","alt":"Power TV logo","bbox":[72,54,86,86]}
+{"kind":"notes","id":"nt/g4iby0","slide":4,"text":""}
+{"kind":"slide","id":"sl/5vquqp","slide":5,"title":"What Power TV will cover","textShapes":15}
+{"kind":"shape","id":"sh/ulwval87","slide":5,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":5,"text":"What Power TV will cover","textPreview":"What Power TV will cover","textChars":24,"textLines":1,"bbox":[72,58,940,72]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":5,"text":"A focused daily mix\nfor Muslim viewers","textPreview":"A focused daily mix | for Muslim viewers","textChars":38,"textLines":2,"bbox":[72,130,740,62]}
+{"kind":"shape","id":"sh/ji5snelo","slide":5,"bbox":[72,210,350,165]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":5,"text":"Community Safety","textPreview":"Community Safety","textChars":16,"textLines":1,"bbox":[94,230,306,34]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":5,"text":"Mosque safety, hate-crime awareness,\naccidents, weather, scams,\nand public alerts.","textPreview":"Mosque safety, hate-crime awareness, | accidents, weather, scams, | and public alerts.","textChars":82,"textLines":3,"bbox":[94,276,306,84]}
+{"kind":"shape","id":"sh/c3ylc7u5","slide":5,"bbox":[465,210,350,165]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":5,"text":"Palestine Watch","textPreview":"Palestine Watch","textChars":15,"textLines":1,"bbox":[487,230,306,34]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":5,"text":"Humanitarian updates, advocacy, relief,\npublic statements, and verified\ndevelopments.","textPreview":"Humanitarian updates, advocacy, relief, | public statements, and verified | developments.","textChars":85,"textLines":3,"bbox":[487,276,306,84]}
+{"kind":"shape","id":"sh/kzupwb2h","slide":5,"bbox":[858,210,350,165]}
+{"kind":"textbox","id":"sh/9knih4by","slide":5,"text":"Bangladesh Desk","textPreview":"Bangladesh Desk","textChars":15,"textLines":1,"bbox":[880,230,306,34]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":5,"text":"Politics, economy, diaspora issues,\ndisasters, student news,\nand community concerns.","textPreview":"Politics, economy, diaspora issues, | disasters, student news, | and community concerns.","textChars":84,"textLines":3,"bbox":[880,276,306,84]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":5,"bbox":[72,410,350,165]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":5,"text":"Canada, USA, UK","textPreview":"Canada, USA, UK","textChars":15,"textLines":1,"bbox":[94,430,306,34]}
+{"kind":"textbox","id":"sh/9w3m94fu","slide":5,"text":"Diaspora news that affects Muslim\nfamilies, students, workers,\nand local communities.","textPreview":"Diaspora news that affects Muslim | families, students, workers, | and local communities.","textChars":85,"textLines":3,"bbox":[94,476,306,84]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":5,"bbox":[465,410,350,165]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":5,"text":"Major World Stories","textPreview":"Major World Stories","textChars":19,"textLines":1,"bbox":[487,430,306,34]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":5,"text":"Wars, major accidents, elections,\npublic safety, and global events\nexplained clearly.","textPreview":"Wars, major accidents, elections, | public safety, and global events | explained clearly.","textChars":85,"textLines":3,"bbox":[487,476,306,84]}
+{"kind":"shape","id":"sh/94fu18jq","slide":5,"bbox":[858,410,350,165]}
+{"kind":"textbox","id":"sh/d0z61032","slide":5,"text":"Dawah Reflection","textPreview":"Dawah Reflection","textChars":16,"textLines":1,"bbox":[880,430,306,34]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":5,"text":"Short reminders about justice, truth,\ncharity, unity, patience,\nand service.","textPreview":"Short reminders about justice, truth, | charity, unity, patience, | and service.","textChars":76,"textLines":3,"bbox":[880,476,306,84]}
+{"kind":"shape","id":"sh/vu9knih4","slide":5,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":5,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"notes","id":"nt/5vquqp","slide":5,"text":""}
+{"kind":"slide","id":"sl/y101dx","slide":6,"title":"Short videos can carry serious news","textShapes":3}
+{"kind":"shape","id":"sh/61032lsz","slide":6,"bbox":[650,0,630,720]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":6,"text":"Short videos can carry serious news","textPreview":"Short videos can carry serious news","textChars":35,"textLines":1,"bbox":[705,90,500,130]}
+{"kind":"shape","id":"sh/d4vmtwra","slide":6,"bbox":[705,244,210,7]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":6,"text":"20 to 40 seconds\nClear headline\nDate and location\nSource on screen\nWhy it matters\nSubscribe and share","textPreview":"20 to 40 seconds | Clear headline | Date and location | Source on screen | Why it matters | Subscribe and share","textChars":101,"textLines":6,"bbox":[705,292,505,260]}
+{"kind":"shape","id":"sh/vy90je9c","slide":6,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":6,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"image","id":"im/8nqxs72x","slide":6,"name":"","alt":"Power TV presentation visual","bbox":[0,0,1280,720]}
+{"kind":"image","id":"im/qh0fepkz","slide":6,"name":"","alt":"Power TV logo","bbox":[72,54,82,82]}
+{"kind":"notes","id":"nt/y101dx","slide":6,"text":""}
+{"kind":"slide","id":"sl/py6q0y","slide":7,"title":"Our editorial promise","textShapes":4}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":7,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":7,"text":"Our editorial promise","textPreview":"Our editorial promise","textChars":21,"textLines":1,"bbox":[72,160,900,68]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":7,"text":"Truth is part of our deen.\nSo our news must be careful before it is powerful.","textPreview":"Truth is part of our deen. | So our news must be careful before it is powerful.","textChars":77,"textLines":2,"bbox":[72,248,960,56]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":7,"text":"Verify before posting\nName sources clearly\nRespect victims and families\nAvoid racist or inflammatory language\nCorrect mistakes quickly\nServe the community, not ego","textPreview":"Verify before posting | Name sources clearly | Respect victims and families | Avoid racist or inflammatory language | Correct mistakes qu...","textChars":163,"textLines":6,"bbox":[96,350,920,205]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":7,"bbox":[1015,130,8,420]}
+{"kind":"shape","id":"sh/7mp0bi9s","slide":7,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":7,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"image","id":"im/vixczed8","slide":7,"name":"","alt":"Power TV logo","bbox":[72,58,92,92]}
+{"kind":"notes","id":"nt/py6q0y","slide":7,"text":""}
+{"kind":"slide","id":"sl/q0rg46","slide":8,"title":"Power TV can create real community impact","textShapes":11}
+{"kind":"shape","id":"sh/2x4nap4r","slide":8,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":8,"text":"Power TV can create real community impact","textPreview":"Power TV can create real community impact","textChars":41,"textLines":1,"bbox":[72,58,1040,72]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":8,"text":"When people subscribe and share,\neach short video can help more families stay informed.","textPreview":"When people subscribe and share, | each short video can help more families stay informed.","textChars":87,"textLines":2,"bbox":[72,144,1030,54]}
+{"kind":"shape","id":"sh/val87ed8","slide":8,"bbox":[92,248,500,135]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":8,"text":"Awareness","textPreview":"Awareness","textChars":9,"textLines":1,"bbox":[116,268,440,32]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":8,"text":"More people learn about local safety,\nrights, events, and urgent updates.","textPreview":"More people learn about local safety, | rights, events, and urgent updates.","textChars":73,"textLines":2,"bbox":[116,310,440,68]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":8,"bbox":[665,248,500,135]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":8,"text":"Unity","textPreview":"Unity","textChars":5,"textLines":1,"bbox":[689,268,440,32]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":8,"text":"Canada, USA, Bangladesh, Palestine,\nand Ummah stories live under one\nMuslim media voice.","textPreview":"Canada, USA, Bangladesh, Palestine, | and Ummah stories live under one | Muslim media voice.","textChars":88,"textLines":3,"bbox":[689,310,440,68]}
+{"kind":"shape","id":"sh/szqtcj6t","slide":8,"bbox":[92,430,500,135]}
+{"kind":"textbox","id":"sh/lkjm1cfa","slide":8,"text":"Representation","textPreview":"Representation","textChars":14,"textLines":1,"bbox":[116,450,440,32]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":8,"text":"Muslim concerns are covered with dignity\ninstead of being reduced to stereotypes.","textPreview":"Muslim concerns are covered with dignity | instead of being reduced to stereotypes.","textChars":81,"textLines":2,"bbox":[116,492,440,68]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":8,"bbox":[665,430,500,135]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":8,"text":"Action","textPreview":"Action","textChars":6,"textLines":1,"bbox":[689,450,440,32]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":8,"text":"Viewers can donate, attend, report, share,\nmake dua, and send verified tips.","textPreview":"Viewers can donate, attend, report, share, | make dua, and send verified tips.","textChars":76,"textLines":2,"bbox":[689,492,440,68]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":8,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":8,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"notes","id":"nt/q0rg46","slide":8,"text":""}
+{"kind":"slide","id":"sl/3ca7ty","slide":9,"title":"We need your support from day one","textShapes":5}
+{"kind":"shape","id":"sh/twra5gbq","slide":9,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":9,"text":"We need your support from day one","textPreview":"We need your support from day one","textChars":33,"textLines":1,"bbox":[72,158,890,72]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":9,"text":"A Muslim news channel grows when the community\ntreats it like a shared responsibility.","textPreview":"A Muslim news channel grows when the community | treats it like a shared responsibility.","textChars":86,"textLines":2,"bbox":[72,250,880,68]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":9,"text":"Subscribe\nFollow on Facebook and YouTube\nShare the first videos\nSend verified local news tips\nSupport truthful Muslim media","textPreview":"Subscribe | Follow on Facebook and YouTube | Share the first videos | Send verified local news tips | Support truthful Muslim media","textChars":123,"textLines":5,"bbox":[102,366,780,180]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":9,"text":"Scan to subscribe","textPreview":"Scan to subscribe","textChars":17,"textLines":1,"bbox":[890,500,310,44]}
+{"kind":"shape","id":"sh/4vmtwra5","slide":9,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":9,"text":"POWER TV | News With Purpose","textPreview":"POWER TV | News With Purpose","textChars":28,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"image","id":"im/nap4r65w","slide":9,"name":"","alt":"Power TV logo","bbox":[72,58,92,92]}
+{"kind":"image","id":"im/nyd0z610","slide":9,"name":"","alt":"Power TV subscribe QR code","bbox":[930,245,230,230]}
+{"kind":"notes","id":"nt/3ca7ty","slide":9,"text":""}
+{"kind":"slide","id":"sl/1c1fgz","slide":10,"title":"Power TV","textShapes":5}
+{"kind":"shape","id":"sh/f6dcbulw","slide":10,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":10,"text":"Power TV","textPreview":"Power TV","textChars":8,"textLines":1,"bbox":[240,90,620,72]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":10,"text":"News With Purpose","textPreview":"News With Purpose","textChars":17,"textLines":1,"bbox":[245,168,520,44]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":10,"text":"Scan now. Subscribe today.\nHelp this become a daily voice for the Ummah.","textPreview":"Scan now. Subscribe today. | Help this become a daily voice for the Ummah.","textChars":72,"textLines":2,"bbox":[76,310,750,120]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":10,"text":"Subscribe | Follow | Share","textPreview":"Subscribe | Follow | Share","textChars":26,"textLines":1,"bbox":[76,515,720,46]}
+{"kind":"shape","id":"sh/83itgfml","slide":10,"bbox":[0,664,1280,56]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":10,"text":"POWER TV | Truth. Community. Ummah.","textPreview":"POWER TV | Truth. Community. Ummah.","textChars":35,"textLines":1,"bbox":[72,681,760,24]}
+{"kind":"image","id":"im/hk3q5o7q","slide":10,"name":"","alt":"Power TV presentation visual","bbox":[0,0,1280,720]}
+{"kind":"image","id":"im/zed8v6ps","slide":10,"name":"","alt":"Power TV logo","bbox":[76,76,126,126]}
+{"kind":"image","id":"im/zqtcj6to","slide":10,"name":"","alt":"Power TV subscribe QR code","bbox":[890,230,270,270]}
+{"kind":"notes","id":"nt/1c1fgz","slide":10,"text":""}

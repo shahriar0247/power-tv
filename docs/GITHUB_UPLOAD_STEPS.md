@@ -30,7 +30,7 @@ Do not re-run the starter command `echo "# power-tv" >> README.md` now. The READ
 
 The current QR code still points to a placeholder:
 
-`https://powertvnews.github.io/launch`
+`https://shahriar0247.github.io/power-tv/`
 
 After the real GitHub Pages, YouTube, Facebook, or Linktree URL is ready, update the QR target and regenerate:
 
@@ -39,3 +39,4 @@ python scripts/generate_launch_assets.py
 ```
 
 Then rebuild the presentation so the QR inside the deck uses the final link.
+
